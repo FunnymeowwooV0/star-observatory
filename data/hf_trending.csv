@@ -4154,3 +4154,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-11-28,Spaces,8,dlouapre/looped-transformers,65,,Data Visualization,https://huggingface.co/spaces/dlouapre/looped-transformers
 2026-11-28,Spaces,9,rdata92/LTX-2.3-10Eros,290,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
 2026-11-28,Spaces,10,HuggingFaceSwarms/scaling-swarms,53,,Other,https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms
+2026-11-29,模型,1,thinkingmachines/Inkling-2-Mini,6644,177012,image-text-to-text,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+2026-11-29,模型,2,unsloth/Inkling-2-Mini-GGUF,1699,3621301,image-text-to-text,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF
+2026-11-29,模型,3,prism-ml/Ternary-Bonsai-2.5-27B-GGUF,756,473980,text-generation,https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+2026-11-29,模型,4,SulphurAI/Sulphur-3,1465,759937,,https://huggingface.co/SulphurAI/Sulphur-3
+2026-11-29,模型,5,AtomicChat/Inkling-2-Mini-Uncensored-GGUF,1113,1297386,image-text-to-text,https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF
+2026-11-29,模型,6,inworld/voice-isolator,1056,22810,audio-to-audio,https://huggingface.co/inworld/voice-isolator
+2026-11-29,模型,7,Lightricks/LTX-2.5,13876,3088512,image-to-video,https://huggingface.co/Lightricks/LTX-2.5
+2026-11-29,模型,8,llamaindex/OCRia-nano-1,417,9982,image-to-text,https://huggingface.co/llamaindex/OCRia-nano-1
+2026-11-29,模型,9,ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF,374,97896,text-generation,https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF
+2026-11-29,模型,10,nvidia/Nemotron-Labs-Image-30B-A3B,397,2042,text-to-image,https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B
+2026-11-29,資料集,1,Vyber07/cyber-security,2348,115805,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-11-29,資料集,2,nvidia/simready-assets,1939,1293018,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-11-29,資料集,3,google/physical-engineerings-last-exam,411,598902,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-11-29,資料集,4,Angais/pixel-art-atlas-1.4m,855,84125,,https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m
+2026-11-29,資料集,5,nvidia/USDCraft-10K,277,123241,,https://huggingface.co/datasets/nvidia/USDCraft-10K
+2026-11-29,資料集,6,Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill,174,590,,https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill
+2026-11-29,資料集,7,ccore/ThreeJS-3D-Scenes-v2,193,4425,,https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2
+2026-11-29,資料集,8,inclusionAI/LingSante-MedGuard,137,382,,https://huggingface.co/datasets/inclusionAI/LingSante-MedGuard
+2026-11-29,資料集,9,bones-studio/seed,670,19306,,https://huggingface.co/datasets/bones-studio/seed
+2026-11-29,資料集,10,MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x,729,4320,,https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x
+2026-11-29,Spaces,1,JCisHERE/wan2-2-i2v-v3,941,,Video Generation,https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3
+2026-11-29,Spaces,2,MiniMaxAI/minimax-h3-image,406,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-11-29,Spaces,3,Lakonik/pi-H3,220,,Video Generation,https://huggingface.co/spaces/Lakonik/pi-H3
+2026-11-29,Spaces,4,waitinghere/Krea2T-Revamped,222,,Image Generation,https://huggingface.co/spaces/waitinghere/Krea2T-Revamped
+2026-11-29,Spaces,5,waitinghere/MINIMAX-H3-Ref2VA-Revamped,96,,Video Generation,https://huggingface.co/spaces/waitinghere/MINIMAX-H3-Ref2VA-Revamped
+2026-11-29,Spaces,6,hugging-apps/bfs-best-face-swap,1143,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-11-29,Spaces,7,dlouapre/looped-transformers,72,,Data Visualization,https://huggingface.co/spaces/dlouapre/looped-transformers
+2026-11-29,Spaces,8,kandinskylab/Kandinsky-ImageSR-2.0-Demo,69,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-11-29,Spaces,9,joelniklaus/harness-leaderboard,576,,Data Visualization,https://huggingface.co/spaces/joelniklaus/harness-leaderboard
+2026-11-29,Spaces,10,huggingface/moe-blogpost,883,,Other,https://huggingface.co/spaces/huggingface/moe-blogpost
