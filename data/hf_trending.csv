@@ -4184,3 +4184,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-11-29,Spaces,8,kandinskylab/Kandinsky-ImageSR-2.0-Demo,69,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
 2026-11-29,Spaces,9,joelniklaus/harness-leaderboard,576,,Data Visualization,https://huggingface.co/spaces/joelniklaus/harness-leaderboard
 2026-11-29,Spaces,10,huggingface/moe-blogpost,883,,Other,https://huggingface.co/spaces/huggingface/moe-blogpost
+2026-11-30,模型,1,thinkingmachines/Inkling-2-Mini,6813,211843,image-text-to-text,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+2026-11-30,模型,2,prism-ml/Ternary-Bonsai-2.5-27B-GGUF,902,554366,text-generation,https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+2026-11-30,模型,3,unsloth/Inkling-2-Mini-GGUF,1767,3926671,image-text-to-text,https://huggingface.co/unsloth/Inkling-2-Mini-GGUF
+2026-11-30,模型,4,SulphurAI/Sulphur-3,1537,888085,,https://huggingface.co/SulphurAI/Sulphur-3
+2026-11-30,模型,5,kandinskylab/Kandinsky-ImageSR-2.0,440,1744,image-to-image,https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0
+2026-11-30,模型,6,Lightricks/LTX-2.5,14003,3063511,image-to-video,https://huggingface.co/Lightricks/LTX-2.5
+2026-11-30,模型,7,ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF,434,139677,text-generation,https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF
+2026-11-30,模型,8,llamaindex/OCRia-nano-1,467,12632,image-to-text,https://huggingface.co/llamaindex/OCRia-nano-1
+2026-11-30,模型,9,AtomicChat/Inkling-2-Mini-Uncensored-GGUF,1176,1470331,image-text-to-text,https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF
+2026-11-30,模型,10,nvidia/Nemotron-Labs-Image-30B-A3B,461,2331,text-to-image,https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B
+2026-11-30,資料集,1,Vyber07/cyber-security,2439,122341,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-11-30,資料集,2,nvidia/simready-assets,1962,1259521,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-11-30,資料集,3,google/physical-engineerings-last-exam,441,631094,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-11-30,資料集,4,Angais/pixel-art-atlas-1.4m,877,85135,,https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m
+2026-11-30,資料集,5,ccore/ThreeJS-3D-Scenes-v2,221,5287,,https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2
+2026-11-30,資料集,6,nvidia/USDCraft-10K,296,124520,,https://huggingface.co/datasets/nvidia/USDCraft-10K
+2026-11-30,資料集,7,inclusionAI/LingSante-MedGuard,164,442,,https://huggingface.co/datasets/inclusionAI/LingSante-MedGuard
+2026-11-30,資料集,8,Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill,198,700,,https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill
+2026-11-30,資料集,9,bones-studio/seed,706,19318,,https://huggingface.co/datasets/bones-studio/seed
+2026-11-30,資料集,10,MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x,758,4358,,https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x
+2026-11-30,Spaces,1,JCisHERE/wan2-2-i2v-v3,995,,Video Generation,https://huggingface.co/spaces/JCisHERE/wan2-2-i2v-v3
+2026-11-30,Spaces,2,kandinskylab/Kandinsky-ImageSR-2.0-Demo,149,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-11-30,Spaces,3,MiniMaxAI/minimax-h3-image,417,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-11-30,Spaces,4,dlouapre/looped-transformers,91,,Data Visualization,https://huggingface.co/spaces/dlouapre/looped-transformers
+2026-11-30,Spaces,5,waitinghere/MINIMAX-H3-Ref2VA-Revamped,113,,Video Generation,https://huggingface.co/spaces/waitinghere/MINIMAX-H3-Ref2VA-Revamped
+2026-11-30,Spaces,6,hugging-apps/bfs-best-face-swap,1163,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-11-30,Spaces,7,Lakonik/pi-H3,230,,Video Generation,https://huggingface.co/spaces/Lakonik/pi-H3
+2026-11-30,Spaces,8,waitinghere/Krea2T-Revamped,242,,Image Generation,https://huggingface.co/spaces/waitinghere/Krea2T-Revamped
+2026-11-30,Spaces,9,HuggingFaceSwarms/PyBot,130,,Chatbots,https://huggingface.co/spaces/HuggingFaceSwarms/PyBot
+2026-11-30,Spaces,10,joelniklaus/harness-leaderboard,585,,Data Visualization,https://huggingface.co/spaces/joelniklaus/harness-leaderboard
