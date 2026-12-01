@@ -1499,3 +1499,13 @@ date,rank,title,points,comments,hn_url,url
 2026-11-30,8,Post-quantum encryption adoption,253,124,https://news.ycombinator.com/item?id=50693569,https://radar.cloudflare.com/post-quantum
 2026-11-30,9,Nearly 2B credentials exposed in a publicly accessible database,242,126,https://news.ycombinator.com/item?id=50690043,https://www.expressvpn.com/research/2billion-credentials-exposed
 2026-11-30,10,"Borland's DOS compilers, rebuilt from their own binaries",233,84,https://news.ycombinator.com/item?id=50687448,https://github.com/abedegno/borland-reborn
+2026-12-02,1,Initial Assessment of Anthropic's Findings on Lattice Cryptography,761,408,https://news.ycombinator.com/item?id=50707834,https://cirg.org/statements/1/
+2026-12-02,2,Best Buy Putting 4K UHD Discs Back on Store Shelves,611,463,https://news.ycombinator.com/item?id=50707866,https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/
+2026-12-02,3,CrowdGPT – A Collaboratively Trained AI,560,214,https://news.ycombinator.com/item?id=50705136,https://www.crowdgpt.net/
+2026-12-02,4,Advent of Code 2026,474,221,https://news.ycombinator.com/item?id=50714945,https://adventofcode.com/2026
+2026-12-02,5,Hetzner Inference API,437,146,https://news.ycombinator.com/item?id=50712416,https://www.hetzner.com/ai/inference-api/
+2026-12-02,6,Bob's Company,397,230,https://news.ycombinator.com/item?id=50712373,https://lucumr.pocoo.org/2026/11/28/bob/
+2026-12-02,7,Writing a paper is no longer a signal,357,280,https://news.ycombinator.com/item?id=50706635,https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/
+2026-12-02,8,Usb2shell: Root on Linux from a USB Plug-In,340,152,https://news.ycombinator.com/item?id=50706614,https://usb2shell.com/
+2026-12-02,9,Advent of Puzzles – An advent calendar with 25 logic puzzles,337,81,https://news.ycombinator.com/item?id=50708657,https://adventofpuzzles.io/
+2026-12-02,10,Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf],301,155,https://news.ycombinator.com/item?id=50707904,https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf
