@@ -1509,3 +1509,13 @@ date,rank,title,points,comments,hn_url,url
 2026-12-02,8,Usb2shell: Root on Linux from a USB Plug-In,340,152,https://news.ycombinator.com/item?id=50706614,https://usb2shell.com/
 2026-12-02,9,Advent of Puzzles – An advent calendar with 25 logic puzzles,337,81,https://news.ycombinator.com/item?id=50708657,https://adventofpuzzles.io/
 2026-12-02,10,Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf],301,155,https://news.ycombinator.com/item?id=50707904,https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf
+2026-12-03,1,NSA advises immediate transition to post-quantum cryptography,1330,769,https://news.ycombinator.com/item?id=50730738,https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+2026-12-03,2,CellGemma – Model built to help accelerate discovery of new cancer therapies,556,108,https://news.ycombinator.com/item?id=50726701,https://deepmind.google/models/gemma/cellgemma/
+2026-12-03,3,What to Make of the NSA Advisory,309,99,https://news.ycombinator.com/item?id=50734452,https://words.filippo.io/nsa-advisory/
+2026-12-03,4,Anthropic and OpenAI should release their secret internal models,277,116,https://news.ycombinator.com/item?id=50735572,https://www.dwarkesh.com/p/no-internal-external-gap
+2026-12-03,5,The end of freelance web development,232,209,https://news.ycombinator.com/item?id=50732864,https://marcarea.com/weblog/2026/11/04/ai-and-me
+2026-12-03,6,Nvidia Partners with SpaceX to Launch Datacenters into Space,205,604,https://news.ycombinator.com/item?id=50730556,https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880
+2026-12-03,7,"GameMaker adopts Godot's AI policy, hoping to establish consistency",181,177,https://news.ycombinator.com/item?id=50729675,https://gamemaker.io/en/blog/gamemaker-ai-contributions
+2026-12-03,8,Ask HN: Who is hiring? (December 2026),137,187,https://news.ycombinator.com/item?id=50716606,https://news.ycombinator.com/item?id=50716606
+2026-12-03,9,Amber Eye: a Slay the Spire engine approaching top-level play,129,68,https://news.ycombinator.com/item?id=50733552,https://8e9f.github.io/amber_eye/
+2026-12-03,10,Zig gets improved float parser/formatter,118,25,https://news.ycombinator.com/item?id=50733624,https://codeberg.org/ziglang/zig/pulls/37793
