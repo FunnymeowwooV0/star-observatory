@@ -4274,3 +4274,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-03,Spaces,8,Lakonik/pi-H3,214,,Video Generation,https://huggingface.co/spaces/Lakonik/pi-H3
 2026-12-03,Spaces,9,HuggingFaceSwarms/scaling-swarms,69,,Other,https://huggingface.co/spaces/HuggingFaceSwarms/scaling-swarms
 2026-12-03,Spaces,10,harness-hub/harness-leaderboard,583,,Model Benchmarking,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-04,模型,1,Amazon-FMR/Ergo,2025,10312,text-generation,https://huggingface.co/Amazon-FMR/Ergo
+2026-12-04,模型,2,baidu/Unlimited-SVG,1594,20060,image-text-to-text,https://huggingface.co/baidu/Unlimited-SVG
+2026-12-04,模型,3,thinkingmachines/Inkling-2-Mini,4037,300528,image-text-to-text,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+2026-12-04,模型,4,prism-ml/Ternary-Bonsai-2.5-27B-GGUF,1172,962541,text-generation,https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+2026-12-04,模型,5,kandinskylab/Kandinsky-ImageSR-2.0,655,7870,image-to-image,https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0
+2026-12-04,模型,6,Lightricks/LTX-2.5,13939,3030400,image-to-video,https://huggingface.co/Lightricks/LTX-2.5
+2026-12-04,模型,7,ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF,508,261617,text-generation,https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF
+2026-12-04,模型,8,ibm-granite/granite-docling-v2-2b,416,6054,image-text-to-text,https://huggingface.co/ibm-granite/granite-docling-v2-2b
+2026-12-04,模型,9,google/cellgemma-e4b,423,6108,text-generation,https://huggingface.co/google/cellgemma-e4b
+2026-12-04,模型,10,SulphurAI/Sulphur-3,1391,1189108,,https://huggingface.co/SulphurAI/Sulphur-3
+2026-12-04,資料集,1,Vyber07/cyber-security,2448,139248,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-04,資料集,2,nvidia/simready-assets,1870,1489061,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-04,資料集,3,google/physical-engineerings-last-exam,384,728657,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-04,資料集,4,harness-hub/UltraTerminal,135,5726,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-04,資料集,5,liumindmind/Fable-Kawaii-3D-ThreeJS,111,26607,,https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS
+2026-12-04,資料集,6,LumineResearch/Lumine2-data,117,7829,,https://huggingface.co/datasets/LumineResearch/Lumine2-data
+2026-12-04,資料集,7,Angais/pixel-art-atlas-1.4m,768,88985,,https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m
+2026-12-04,資料集,8,bones-studio/seed,563,19884,,https://huggingface.co/datasets/bones-studio/seed
+2026-12-04,資料集,9,poseljacob/tweet-human-vs-ai-v5,105,2676,,https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5
+2026-12-04,資料集,10,ArnieRamesh/CounterStrike-Dataset,99,11254,,https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset
+2026-12-04,Spaces,1,kandinskylab/Kandinsky-ImageSR-2.0-Demo,253,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-12-04,Spaces,2,dlouapre/looped-transformers,155,,Data Visualization,https://huggingface.co/spaces/dlouapre/looped-transformers
+2026-12-04,Spaces,3,baidu/Unlimited-SVG,97,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG
+2026-12-04,Spaces,4,google/cellgemma,100,,Other,https://huggingface.co/spaces/google/cellgemma
+2026-12-04,Spaces,5,MiniMaxAI/minimax-h3-image,446,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-04,Spaces,6,hugging-apps/bfs-best-face-swap,1062,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-04,Spaces,7,waitinghere/Krea2T-Revamped,261,,Image Generation,https://huggingface.co/spaces/waitinghere/Krea2T-Revamped
+2026-12-04,Spaces,8,ibm-granite/granite-docling-v2-playground,76,,Document Analysis,https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground
+2026-12-04,Spaces,9,rdata92/LTX-2.3-10Eros,327,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
+2026-12-04,Spaces,10,harness-hub/harness-leaderboard,595,,Model Benchmarking,https://huggingface.co/spaces/harness-hub/harness-leaderboard

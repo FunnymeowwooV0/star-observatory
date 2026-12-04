@@ -1519,3 +1519,13 @@ date,rank,title,points,comments,hn_url,url
 2026-12-03,8,Ask HN: Who is hiring? (December 2026),137,187,https://news.ycombinator.com/item?id=50716606,https://news.ycombinator.com/item?id=50716606
 2026-12-03,9,Amber Eye: a Slay the Spire engine approaching top-level play,129,68,https://news.ycombinator.com/item?id=50733552,https://8e9f.github.io/amber_eye/
 2026-12-03,10,Zig gets improved float parser/formatter,118,25,https://news.ycombinator.com/item?id=50733624,https://codeberg.org/ziglang/zig/pulls/37793
+2026-12-04,1,Prelude 9B open European model,808,200,https://news.ycombinator.com/item?id=50749376,https://openeurollm.eu/blog/prelude-announcement
+2026-12-04,2,Cloudflare will be fully post-quantum in 2027,756,407,https://news.ycombinator.com/item?id=50744609,https://blog.cloudflare.com/project-quantum-leap/
+2026-12-04,3,Rex is now available to everyone,626,232,https://news.ycombinator.com/item?id=50749139,https://www.superlogical.com/updates/rex-available-to-everyone
+2026-12-04,4,How Far Behind Are Open-Weight Models?,508,420,https://news.ycombinator.com/item?id=50748168,https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
+2026-12-04,5,"MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",404,144,https://news.ycombinator.com/item?id=50747624,https://github.com/MiniMax-AI/MiniMax-M4
+2026-12-04,6,Laravel for COBOL,377,118,https://news.ycombinator.com/item?id=50748433,https://github.com/pihedy/laravel-cobol
+2026-12-04,7,NixOS 26.11,371,158,https://news.ycombinator.com/item?id=50751083,https://nixos.org/blog/announcements/2026/nixos-2611/
+2026-12-04,8,Post-quantum key exchange in Tailscale v1.106,300,48,https://news.ycombinator.com/item?id=50750276,https://tailscale.com/blog/pqc-key-exchange
+2026-12-04,9,Transferring Human Thoughts into Qwen,212,113,https://news.ycombinator.com/item?id=50745210,https://ruxytrace.com/research/thought-transfer/
+2026-12-04,10,"macOS 27.3: New ""Accessibility"" Permission Warning",210,138,https://news.ycombinator.com/item?id=50752861,https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/
