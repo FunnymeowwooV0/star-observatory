@@ -4304,3 +4304,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-04,Spaces,8,ibm-granite/granite-docling-v2-playground,76,,Document Analysis,https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground
 2026-12-04,Spaces,9,rdata92/LTX-2.3-10Eros,327,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
 2026-12-04,Spaces,10,harness-hub/harness-leaderboard,595,,Model Benchmarking,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-05,模型,1,Qwen/Qwen4-35B-A3B,4591,33535,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-05,模型,2,Amazon-FMR/Ergo,2278,17772,text-generation,https://huggingface.co/Amazon-FMR/Ergo
+2026-12-05,模型,3,baidu/Unlimited-SVG,1842,23118,image-text-to-text,https://huggingface.co/baidu/Unlimited-SVG
+2026-12-05,模型,4,unsloth/Qwen4-35B-A3B-GGUF,1538,3578373,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-05,模型,5,thinkingmachines/Inkling-2-Mini,3982,326255,image-text-to-text,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+2026-12-05,模型,6,prism-ml/Ternary-Bonsai-2.5-27B-GGUF,1249,1053547,text-generation,https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+2026-12-05,模型,7,kandinskylab/Kandinsky-ImageSR-2.0,729,8980,image-to-image,https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0
+2026-12-05,模型,8,ibm-granite/granite-docling-v2-2b,515,9540,image-text-to-text,https://huggingface.co/ibm-granite/granite-docling-v2-2b
+2026-12-05,模型,9,google/cellgemma-e4b,529,11348,text-generation,https://huggingface.co/google/cellgemma-e4b
+2026-12-05,模型,10,Qwen/Qwen4-35B-A3B-FP8,455,18379,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8
+2026-12-05,資料集,1,Vyber07/cyber-security,2546,143431,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-05,資料集,2,google/physical-engineerings-last-exam,338,780177,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-05,資料集,3,nvidia/simready-assets,1933,1808738,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-05,資料集,4,harness-hub/UltraTerminal,177,10457,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-05,資料集,5,liumindmind/Fable-Kawaii-3D-ThreeJS,157,28929,,https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS
+2026-12-05,資料集,6,LumineResearch/Lumine2-data,153,17358,,https://huggingface.co/datasets/LumineResearch/Lumine2-data
+2026-12-05,資料集,7,Angais/pixel-art-atlas-1.4m,809,89966,,https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m
+2026-12-05,資料集,8,commoncrawl/atlantic-cc-v1.0,69,1710,,https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+2026-12-05,資料集,9,nvidia/USDCraft-Daily-10K,88,41841,,https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
+2026-12-05,資料集,10,ArnieRamesh/CounterStrike-Dataset,138,18528,,https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset
+2026-12-05,Spaces,1,kandinskylab/Kandinsky-ImageSR-2.0-Demo,274,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-12-05,Spaces,2,baidu/Unlimited-SVG,119,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG
+2026-12-05,Spaces,3,google/cellgemma,127,,Other,https://huggingface.co/spaces/google/cellgemma
+2026-12-05,Spaces,4,dlouapre/looped-transformers,166,,Data Visualization,https://huggingface.co/spaces/dlouapre/looped-transformers
+2026-12-05,Spaces,5,MiniMaxAI/minimax-h3-image,471,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-05,Spaces,6,hugging-apps/bfs-best-face-swap,1094,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-05,Spaces,7,rdata92/LTX-2.3-10Eros,350,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
+2026-12-05,Spaces,8,waitinghere/Krea2T-Revamped,271,,Image Generation,https://huggingface.co/spaces/waitinghere/Krea2T-Revamped
+2026-12-05,Spaces,9,ibm-granite/granite-docling-v2-playground,81,,Document Analysis,https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground
+2026-12-05,Spaces,10,traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora,126,,Video Generation,https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora

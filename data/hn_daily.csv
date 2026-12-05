@@ -1529,3 +1529,13 @@ date,rank,title,points,comments,hn_url,url
 2026-12-04,8,Post-quantum key exchange in Tailscale v1.106,300,48,https://news.ycombinator.com/item?id=50750276,https://tailscale.com/blog/pqc-key-exchange
 2026-12-04,9,Transferring Human Thoughts into Qwen,212,113,https://news.ycombinator.com/item?id=50745210,https://ruxytrace.com/research/thought-transfer/
 2026-12-04,10,"macOS 27.3: New ""Accessibility"" Permission Warning",210,138,https://news.ycombinator.com/item?id=50752861,https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/
+2026-12-05,1,Did AI rediscover a cryptographic attack NSA had known since 2015?,876,603,https://news.ycombinator.com/item?id=50762585,https://an.dywa.ng/ecc.html
+2026-12-05,2,Intellectual Debt After Generative AI,567,385,https://news.ycombinator.com/item?id=50757517,https://www.noemamag.com/intellectual-debt-after-generative-ai/
+2026-12-05,3,My OpenAI Dot made a discovery without me asking,529,221,https://news.ycombinator.com/item?id=50768834,https://echo.ls/dots-cwc/
+2026-12-05,4,CleanYourTV: Remove Ads and Bloat from Android TV and Google TV,505,172,https://news.ycombinator.com/item?id=50762368,https://cleanyour.tv
+2026-12-05,5,Into which trinitarian heresy hath ye fallen?,466,348,https://news.ycombinator.com/item?id=50764235,https://blesswrong.com
+2026-12-05,6,I just heard from a reliable source that ECC P-256 was broken,408,182,https://news.ycombinator.com/item?id=50767100,https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
+2026-12-05,7,Claude still falls for old jailbreak exploits,350,205,https://news.ycombinator.com/item?id=50764475,https://spectrum.ieee.org/anthropic-ipo-security
+2026-12-05,8,An OS with no threads: The Actor Model,327,145,https://news.ycombinator.com/item?id=50758542,https://www.timdbg.com/posts/dbgos-actor-model/
+2026-12-05,9,"Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",281,132,https://news.ycombinator.com/item?id=50762625,https://github.com/weavon/weavon
+2026-12-05,10,"Rare books destroyed in truck crash, upending Oakland man's future",248,73,https://news.ycombinator.com/item?id=50764364,https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/
