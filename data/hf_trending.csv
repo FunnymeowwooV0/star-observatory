@@ -4334,3 +4334,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-05,Spaces,8,waitinghere/Krea2T-Revamped,271,,Image Generation,https://huggingface.co/spaces/waitinghere/Krea2T-Revamped
 2026-12-05,Spaces,9,ibm-granite/granite-docling-v2-playground,81,,Document Analysis,https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground
 2026-12-05,Spaces,10,traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora,126,,Video Generation,https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora
+2026-12-06,模型,1,Qwen/Qwen4-35B-A3B,5400,63617,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-06,模型,2,Amazon-FMR/Ergo,2413,20274,text-generation,https://huggingface.co/Amazon-FMR/Ergo
+2026-12-06,模型,3,unsloth/Qwen4-35B-A3B-GGUF,1904,7423061,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-06,模型,4,baidu/Unlimited-SVG,2372,24016,image-text-to-text,https://huggingface.co/baidu/Unlimited-SVG
+2026-12-06,模型,5,prism-ml/Ternary-Bonsai-2.5-27B-GGUF,1309,1100607,text-generation,https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+2026-12-06,模型,6,ibm-granite/granite-docling-v2-2b,575,10472,image-text-to-text,https://huggingface.co/ibm-granite/granite-docling-v2-2b
+2026-12-06,模型,7,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,800,472538,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-06,模型,8,google/cellgemma-e4b,601,12619,text-generation,https://huggingface.co/google/cellgemma-e4b
+2026-12-06,模型,9,kandinskylab/Kandinsky-ImageSR-2.0,801,9381,image-to-image,https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0
+2026-12-06,模型,10,thinkingmachines/Inkling-2-Mini,4523,335645,image-text-to-text,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+2026-12-06,資料集,1,Vyber07/cyber-security,2605,143249,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-06,資料集,2,google/physical-engineerings-last-exam,394,784922,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-06,資料集,3,nvidia/simready-assets,1979,1815725,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-06,資料集,4,harness-hub/UltraTerminal,209,11042,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-06,資料集,5,liumindmind/Fable-Kawaii-3D-ThreeJS,192,29292,,https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS
+2026-12-06,資料集,6,LumineResearch/Lumine2-data,193,19061,,https://huggingface.co/datasets/LumineResearch/Lumine2-data
+2026-12-06,資料集,7,commoncrawl/atlantic-cc-v1.0,117,3836,,https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+2026-12-06,資料集,8,ArnieRamesh/CounterStrike-Dataset,178,19540,,https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset
+2026-12-06,資料集,9,nvidia/USDCraft-Daily-10K,125,49155,,https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
+2026-12-06,資料集,10,poseljacob/tweet-human-vs-ai-v5,167,3114,,https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5
+2026-12-06,Spaces,1,kandinskylab/Kandinsky-ImageSR-2.0-Demo,290,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-12-06,Spaces,2,baidu/Unlimited-SVG,127,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG
+2026-12-06,Spaces,3,google/cellgemma,135,,Other,https://huggingface.co/spaces/google/cellgemma
+2026-12-06,Spaces,4,dlouapre/looped-transformers,173,,Data Visualization,https://huggingface.co/spaces/dlouapre/looped-transformers
+2026-12-06,Spaces,5,MiniMaxAI/minimax-h3-image,479,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-06,Spaces,6,traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora,154,,Video Generation,https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora
+2026-12-06,Spaces,7,hugging-apps/bfs-best-face-swap,1103,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-06,Spaces,8,rdata92/LTX-2.3-10Eros,366,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
+2026-12-06,Spaces,9,harness-hub/harness-leaderboard,620,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-06,Spaces,10,ibm-granite/granite-docling-v2-playground,86,,Document Analysis,https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground

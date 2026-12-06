@@ -1539,3 +1539,13 @@ date,rank,title,points,comments,hn_url,url
 2026-12-05,8,An OS with no threads: The Actor Model,327,145,https://news.ycombinator.com/item?id=50758542,https://www.timdbg.com/posts/dbgos-actor-model/
 2026-12-05,9,"Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",281,132,https://news.ycombinator.com/item?id=50762625,https://github.com/weavon/weavon
 2026-12-05,10,"Rare books destroyed in truck crash, upending Oakland man's future",248,73,https://news.ycombinator.com/item?id=50764364,https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/
+2026-12-06,1,Joint statement from Anthropic and OpenAI on recent advances in cryptography,1081,726,https://news.ycombinator.com/item?id=50775641,https://www.anthropic.com/news/joint-statement-cryptography
+2026-12-06,2,Owls in Towels,438,44,https://news.ycombinator.com/item?id=50761662,https://owlsintowels.org/
+2026-12-06,3,Mistral Vibe: The coding agent for chonky codebases,392,137,https://news.ycombinator.com/item?id=50774578,https://mistral.ai/products/vibe/
+2026-12-06,4,"Yes, P-256 is probably cooked",308,161,https://news.ycombinator.com/item?id=50775795,https://www.int08h.com/post/how-cooked-are-your-keys/
+2026-12-06,5,"OpenBridge, a modern standard for industrial UIs",287,57,https://news.ycombinator.com/item?id=50778049,https://www.openbridge.no
+2026-12-06,6,The bitter lesson for agent memory,283,92,https://news.ycombinator.com/item?id=50779419,https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+2026-12-06,7,The need for at least a third mobile OS option,240,167,https://news.ycombinator.com/item?id=50776982,https://blog.ovalerio.net/archives/3359
+2026-12-06,8,"DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",205,35,https://news.ycombinator.com/item?id=50776787,https://dreamstation.systems/personal/dkimdebian.html
+2026-12-06,9,Cryptography rumors are getting more specific,189,127,https://news.ycombinator.com/item?id=50777765,https://www.johndcook.com/blog/2026/12/05/dlp-attack/
+2026-12-06,10,MAI Transcribe 2.5: The new frontier of speech recognition,179,44,https://news.ycombinator.com/item?id=50780836,https://microsoft.ai/news/mai-transcribe-2-5/
