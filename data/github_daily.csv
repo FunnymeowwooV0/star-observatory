@@ -1542,3 +1542,13 @@ date,rank,repo,new_stars,total_stars,language,url,description
 2026-12-06,8,bitcoin/bitcoin,307,91380,C++,https://github.com/bitcoin/bitcoin,Bitcoin Core integration/staging tree
 2026-12-06,9,cursor/plugins,274,21986,TypeScript,https://github.com/cursor/plugins,Cursor plugin specification and official plugins
 2026-12-06,10,unslothai/unsloth,181,81356,Python,https://github.com/unslothai/unsloth,"Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+2026-12-07,1,RinDig/icm-architect,2723,7761,Python,https://github.com/RinDig/icm-architect,"Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+2026-12-07,2,Niko1221/Strata,1170,55121,C++,https://github.com/Niko1221/Strata,"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware."
+2026-12-07,3,thesysdev/openui,1056,19853,TypeScript,https://github.com/thesysdev/openui,The Open Standard for Generative UI
+2026-12-07,4,Infisical/infisical,702,32786,TypeScript,https://github.com/Infisical/infisical,"Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents."
+2026-12-07,5,unslothai/unsloth,476,81848,Python,https://github.com/unslothai/unsloth,"Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+2026-12-07,6,andrewyng/openworker,427,21700,Python,https://github.com/andrewyng/openworker,
+2026-12-07,7,ChromeDevTools/chrome-devtools-mcp,405,61535,TypeScript,https://github.com/ChromeDevTools/chrome-devtools-mcp,Chrome DevTools for coding agents
+2026-12-07,8,ArnasDon/wacrm,357,3745,TypeScript,https://github.com/ArnasDon/wacrm,"Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
+2026-12-07,9,jundot/omlx,306,24867,Python,https://github.com/jundot/omlx,LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+2026-12-07,10,jesdga95/basalt,304,3681,C++,https://github.com/jesdga95/basalt,Local inference engine optimized for NVIDIA Blackwell

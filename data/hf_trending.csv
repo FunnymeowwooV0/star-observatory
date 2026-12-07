@@ -4364,3 +4364,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-06,Spaces,8,rdata92/LTX-2.3-10Eros,366,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
 2026-12-06,Spaces,9,harness-hub/harness-leaderboard,620,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
 2026-12-06,Spaces,10,ibm-granite/granite-docling-v2-playground,86,,Document Analysis,https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground
+2026-12-07,模型,1,Qwen/Qwen4-35B-A3B,6056,102783,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-07,模型,2,Amazon-FMR/Ergo,2580,22534,text-generation,https://huggingface.co/Amazon-FMR/Ergo
+2026-12-07,模型,3,unsloth/Qwen4-35B-A3B-GGUF,2234,11246009,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-07,模型,4,baidu/Unlimited-SVG,2597,25432,image-text-to-text,https://huggingface.co/baidu/Unlimited-SVG
+2026-12-07,模型,5,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,1224,1876298,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-07,模型,6,thinkingmachines/Inkling-2-Mini,4069,350195,image-text-to-text,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+2026-12-07,模型,7,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,678,0,text-generation,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+2026-12-07,模型,8,google/cellgemma-e4b,673,14517,text-generation,https://huggingface.co/google/cellgemma-e4b
+2026-12-07,模型,9,Qwen/Qwen4-35B-A3B-FP8,605,62978,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8
+2026-12-07,模型,10,google/medgemma-2-26B-A4B-it,513,5446,image-text-to-text,https://huggingface.co/google/medgemma-2-26B-A4B-it
+2026-12-07,資料集,1,Vyber07/cyber-security,2686,144284,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-07,資料集,2,google/physical-engineerings-last-exam,448,804179,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-07,資料集,3,harness-hub/UltraTerminal,249,12602,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-07,資料集,4,nvidia/simready-assets,2013,1903654,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-07,資料集,5,liumindmind/Fable-Kawaii-3D-ThreeJS,231,33827,,https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS
+2026-12-07,資料集,6,commoncrawl/atlantic-cc-v1.0,158,8091,,https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+2026-12-07,資料集,7,LumineResearch/Lumine2-data,228,23617,,https://huggingface.co/datasets/LumineResearch/Lumine2-data
+2026-12-07,資料集,8,RPGForgeAI/librivox-character-voices,154,1981,,https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+2026-12-07,資料集,9,ArnieRamesh/CounterStrike-Dataset,214,28107,,https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset
+2026-12-07,資料集,10,nvidia/USDCraft-Daily-10K,154,67495,,https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
+2026-12-07,Spaces,1,kandinskylab/Kandinsky-ImageSR-2.0-Demo,337,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-12-07,Spaces,2,baidu/Unlimited-SVG,174,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG
+2026-12-07,Spaces,3,google/cellgemma,160,,Other,https://huggingface.co/spaces/google/cellgemma
+2026-12-07,Spaces,4,traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora,222,,Video Generation,https://huggingface.co/spaces/traderharikrishna/Wan_2.2_I2V_14B_Custom_Lora
+2026-12-07,Spaces,5,MiniMaxAI/minimax-h3-image,514,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-07,Spaces,6,dlouapre/looped-transformers,195,,Data Visualization,https://huggingface.co/spaces/dlouapre/looped-transformers
+2026-12-07,Spaces,7,rdata92/qwen-image-21-uncensored,258,,Image Generation,https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored
+2026-12-07,Spaces,8,rdata92/LTX-2.3-10Eros,397,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
+2026-12-07,Spaces,9,hugging-apps/bfs-best-face-swap,1141,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-07,Spaces,10,harness-hub/harness-leaderboard,664,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
