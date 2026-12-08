@@ -1552,3 +1552,13 @@ date,rank,repo,new_stars,total_stars,language,url,description
 2026-12-07,8,ArnasDon/wacrm,357,3745,TypeScript,https://github.com/ArnasDon/wacrm,"Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it."
 2026-12-07,9,jundot/omlx,306,24867,Python,https://github.com/jundot/omlx,LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 2026-12-07,10,jesdga95/basalt,304,3681,C++,https://github.com/jesdga95/basalt,Local inference engine optimized for NVIDIA Blackwell
+2026-12-08,1,RinDig/icm-architect,1704,9556,Python,https://github.com/RinDig/icm-architect,"Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one"
+2026-12-08,2,magnitudedev/magnitude,1416,12368,Rust,https://github.com/magnitudedev/magnitude,"Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU."
+2026-12-08,3,thesysdev/openui,1182,21148,TypeScript,https://github.com/thesysdev/openui,The Open Standard for Generative UI
+2026-12-08,4,BitterSecurity/Decepticon,713,8886,Python,https://github.com/BitterSecurity/Decepticon,Autonomous Hacking Agent for Red Team
+2026-12-08,5,jesdga95/basalt,616,4349,C++,https://github.com/jesdga95/basalt,Local inference engine optimized for NVIDIA Blackwell
+2026-12-08,6,jackwener/OpenCLI,576,32523,JavaScript,https://github.com/jackwener/OpenCLI,"Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives."
+2026-12-08,7,unslothai/unsloth,464,82345,Python,https://github.com/unslothai/unsloth,"Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+2026-12-08,8,ChromeDevTools/chrome-devtools-mcp,400,61979,TypeScript,https://github.com/ChromeDevTools/chrome-devtools-mcp,Chrome DevTools for coding agents
+2026-12-08,9,andrewyng/openworker,241,21998,Python,https://github.com/andrewyng/openworker,
+2026-12-08,10,rohitg00/ai-engineering-from-scratch,219,82130,Python,https://github.com/rohitg00/ai-engineering-from-scratch,Learn AI Engineering! Learn it. Build it. Ship it for others.

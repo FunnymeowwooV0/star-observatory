@@ -4394,3 +4394,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-07,Spaces,8,rdata92/LTX-2.3-10Eros,397,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
 2026-12-07,Spaces,9,hugging-apps/bfs-best-face-swap,1141,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
 2026-12-07,Spaces,10,harness-hub/harness-leaderboard,664,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-08,模型,1,Qwen/Qwen4-35B-A3B,6666,133411,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-08,模型,2,unsloth/Qwen4-35B-A3B-GGUF,2544,14430809,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-08,模型,3,Amazon-FMR/Ergo,2664,27306,text-generation,https://huggingface.co/Amazon-FMR/Ergo
+2026-12-08,模型,4,baidu/Unlimited-SVG,2740,28491,image-text-to-text,https://huggingface.co/baidu/Unlimited-SVG
+2026-12-08,模型,5,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,1507,3389710,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-08,模型,6,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,897,491350,image-text-to-text,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+2026-12-08,模型,7,thinkingmachines/Inkling-2-Mini,4065,368402,image-text-to-text,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+2026-12-08,模型,8,google/cellgemma-e4b,697,16530,text-generation,https://huggingface.co/google/cellgemma-e4b
+2026-12-08,模型,9,CohereLabs/cohere-transcribe-2.0,338,10,automatic-speech-recognition,https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+2026-12-08,模型,10,openbmb/MiniCPM5-15B-A2.5B,979,16940,text-generation,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+2026-12-08,資料集,1,Vyber07/cyber-security,2756,146407,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-08,資料集,2,google/physical-engineerings-last-exam,482,816790,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-08,資料集,3,nvidia/simready-assets,2038,2085419,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-08,資料集,4,harness-hub/UltraTerminal,265,14829,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-08,資料集,5,commoncrawl/atlantic-cc-v1.0,171,16662,,https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+2026-12-08,資料集,6,LumineResearch/Lumine2-data,244,29226,,https://huggingface.co/datasets/LumineResearch/Lumine2-data
+2026-12-08,資料集,7,liumindmind/Fable-Kawaii-3D-ThreeJS,237,35074,,https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS
+2026-12-08,資料集,8,ArnieRamesh/CounterStrike-Dataset,233,32176,,https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset
+2026-12-08,資料集,9,RPGForgeAI/librivox-character-voices,164,2501,,https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+2026-12-08,資料集,10,nvidia/USDCraft-Daily-10K,160,97832,,https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
+2026-12-08,Spaces,1,baidu/Unlimited-SVG,188,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG
+2026-12-08,Spaces,2,kandinskylab/Kandinsky-ImageSR-2.0-Demo,335,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-12-08,Spaces,3,google/cellgemma,157,,Other,https://huggingface.co/spaces/google/cellgemma
+2026-12-08,Spaces,4,harness-hub/harness-leaderboard,665,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-08,Spaces,5,MiniMaxAI/minimax-h3-image,510,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-08,Spaces,6,rdata92/qwen-image-21-uncensored,270,,Image Generation,https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored
+2026-12-08,Spaces,7,rdata92/LTX-2.3-10Eros,397,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
+2026-12-08,Spaces,8,Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing,125,,Video Generation,https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing
+2026-12-08,Spaces,9,dlouapre/looped-transformers,182,,Data Visualization,https://huggingface.co/spaces/dlouapre/looped-transformers
+2026-12-08,Spaces,10,amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer,241,,Image Editing,https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer
