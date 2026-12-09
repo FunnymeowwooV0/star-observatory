@@ -4424,3 +4424,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-08,Spaces,8,Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing,125,,Video Generation,https://huggingface.co/spaces/Ridinthatjawn/wan2-2-fp8da-aoti-preview-2c-finishing
 2026-12-08,Spaces,9,dlouapre/looped-transformers,182,,Data Visualization,https://huggingface.co/spaces/dlouapre/looped-transformers
 2026-12-08,Spaces,10,amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer,241,,Image Editing,https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer
+2026-12-09,模型,1,Qwen/Qwen4-35B-A3B,7261,185717,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-09,模型,2,unsloth/Qwen4-35B-A3B-GGUF,2837,19657794,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-09,模型,3,Amazon-FMR/Ergo,2802,35188,text-generation,https://huggingface.co/Amazon-FMR/Ergo
+2026-12-09,模型,4,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,1891,5282855,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-09,模型,5,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,1152,1597387,image-text-to-text,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+2026-12-09,模型,6,baidu/Unlimited-SVG,2897,33180,image-text-to-text,https://huggingface.co/baidu/Unlimited-SVG
+2026-12-09,模型,7,CohereLabs/cohere-transcribe-2.0,573,10709,automatic-speech-recognition,https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+2026-12-09,模型,8,thinkingmachines/Inkling-2-Mini,4178,399778,image-text-to-text,https://huggingface.co/thinkingmachines/Inkling-2-Mini
+2026-12-09,模型,9,openbmb/MiniCPM5-15B-A2.5B,1100,28078,text-generation,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+2026-12-09,模型,10,google/medgemma-2-E4B-it,543,8424,any-to-any,https://huggingface.co/google/medgemma-2-E4B-it
+2026-12-09,資料集,1,Vyber07/cyber-security,2901,147292,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-09,資料集,2,google/physical-engineerings-last-exam,573,897266,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-09,資料集,3,nvidia/simready-assets,2127,2383680,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-09,資料集,4,harness-hub/UltraTerminal,353,19741,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-09,資料集,5,commoncrawl/atlantic-cc-v1.0,260,34038,,https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+2026-12-09,資料集,6,r3nzsec/air-ds-2026-001-artex-mizan-chain,167,1566,,https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+2026-12-09,資料集,7,LumineResearch/Lumine2-data,333,38750,,https://huggingface.co/datasets/LumineResearch/Lumine2-data
+2026-12-09,資料集,8,liumindmind/Fable-Kawaii-3D-ThreeJS,323,36827,,https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS
+2026-12-09,資料集,9,RPGForgeAI/librivox-character-voices,237,3725,,https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+2026-12-09,資料集,10,nvidia/USDCraft-Daily-10K,247,147404,,https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
+2026-12-09,Spaces,1,baidu/Unlimited-SVG,232,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG
+2026-12-09,Spaces,2,kandinskylab/Kandinsky-ImageSR-2.0-Demo,378,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-12-09,Spaces,3,harness-hub/harness-leaderboard,711,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-09,Spaces,4,google/cellgemma,184,,Other,https://huggingface.co/spaces/google/cellgemma
+2026-12-09,Spaces,5,rdata92/qwen-image-21-uncensored,342,,Image Generation,https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored
+2026-12-09,Spaces,6,MiniMaxAI/minimax-h3-image,550,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-09,Spaces,7,rdata92/LTX-2.3-10Eros,443,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
+2026-12-09,Spaces,8,CohereLabs/cohere-transcribe-2.0,90,,,https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0
+2026-12-09,Spaces,9,hf-Asdqqq/wan2-2-i2v-v3,97,,Video Generation,https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3
+2026-12-09,Spaces,10,amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer,282,,Image Editing,https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer
