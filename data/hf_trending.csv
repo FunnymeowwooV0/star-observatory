@@ -4454,3 +4454,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-09,Spaces,8,CohereLabs/cohere-transcribe-2.0,90,,,https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0
 2026-12-09,Spaces,9,hf-Asdqqq/wan2-2-i2v-v3,97,,Video Generation,https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3
 2026-12-09,Spaces,10,amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer,282,,Image Editing,https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer
+2026-12-10,模型,1,Qwen/Qwen4-35B-A3B,7767,214555,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-10,模型,2,unsloth/Qwen4-35B-A3B-GGUF,3120,22053345,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-10,模型,3,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,2273,6120465,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-10,模型,4,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,1363,2238683,image-text-to-text,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+2026-12-10,模型,5,baidu/Unlimited-SVG,3032,35075,image-text-to-text,https://huggingface.co/baidu/Unlimited-SVG
+2026-12-10,模型,6,Amazon-FMR/Ergo,2915,39690,text-generation,https://huggingface.co/Amazon-FMR/Ergo
+2026-12-10,模型,7,CohereLabs/cohere-transcribe-2.0,730,15019,automatic-speech-recognition,https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+2026-12-10,模型,8,openbmb/MiniCPM5-15B-A2.5B,1200,33718,text-generation,https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B
+2026-12-10,模型,9,Qwen/Qwen4-35B-A3B-FP8,875,156790,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8
+2026-12-10,模型,10,ideogram-ai/Ideogram-4.6-dev,515,1481,image-to-image,https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+2026-12-10,資料集,1,Vyber07/cyber-security,3025,147553,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-10,資料集,2,google/physical-engineerings-last-exam,663,900756,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-10,資料集,3,commoncrawl/atlantic-cc-v1.0,348,45929,,https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+2026-12-10,資料集,4,harness-hub/UltraTerminal,427,23576,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-10,資料集,5,nvidia/simready-assets,2223,2541727,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-10,資料集,6,r3nzsec/air-ds-2026-001-artex-mizan-chain,265,3911,,https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+2026-12-10,資料集,7,RPGForgeAI/librivox-character-voices,323,4474,,https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+2026-12-10,資料集,8,LumineResearch/Lumine2-data,416,42920,,https://huggingface.co/datasets/LumineResearch/Lumine2-data
+2026-12-10,資料集,9,liumindmind/Fable-Kawaii-3D-ThreeJS,396,37517,,https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS
+2026-12-10,資料集,10,nvidia/USDCraft-Daily-10K,339,172506,,https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K
+2026-12-10,Spaces,1,harness-hub/harness-leaderboard,760,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-10,Spaces,2,baidu/Unlimited-SVG,271,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG
+2026-12-10,Spaces,3,rdata92/qwen-image-21-uncensored,434,,Image Generation,https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored
+2026-12-10,Spaces,4,kandinskylab/Kandinsky-ImageSR-2.0-Demo,412,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-12-10,Spaces,5,rdata92/LTX-2.3-10Eros,492,,Video Generation,https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros
+2026-12-10,Spaces,6,hf-Asdqqq/wan2-2-i2v-v3,156,,Video Generation,https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3
+2026-12-10,Spaces,7,MiniMaxAI/minimax-h3-image,588,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-10,Spaces,8,CohereLabs/cohere-transcribe-2.0,119,,,https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0
+2026-12-10,Spaces,9,hugging-apps/bfs-best-face-swap,1232,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-10,Spaces,10,google/cellgemma,212,,Other,https://huggingface.co/spaces/google/cellgemma

@@ -1579,3 +1579,13 @@ date,rank,title,points,comments,hn_url,url
 2026-12-09,8,Local LLM development is here?,399,350,https://news.ycombinator.com/item?id=50806994,https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
 2026-12-09,9,Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad,381,149,https://news.ycombinator.com/item?id=50813672,https://web.eecs.umich.edu/~paulgrub/essay.html
 2026-12-09,10,Life has seven secrets but I can only remember one at a time,280,99,https://news.ycombinator.com/item?id=50810573,https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can
+2026-12-10,1,The internet needs new locks. Don't let NSA pick them,1207,489,https://news.ycombinator.com/item?id=50826306,https://soghoian.net/blog/internet-needs-new-locks/
+2026-12-10,2,GitHub Sponsors took a $1k fee on a $1k donation,1203,251,https://news.ycombinator.com/item?id=50837118,https://hyperknot.com/blog/github-sponsors-fee-bug/
+2026-12-10,3,"After Oakland installed classroom air purifiers, kids missed less school",679,317,https://news.ycombinator.com/item?id=50828982,https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
+2026-12-10,4,Cloudflare's forced withdrawal of 1.1.1.1 from Belgium,585,334,https://news.ycombinator.com/item?id=50836021,https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+2026-12-10,5,Theta – A foundation model trained on neural network weights directly,578,185,https://news.ycombinator.com/item?id=50823377,https://weightspacelabs.ai/theta/
+2026-12-10,6,"Olo – A whole desktop for Linux, in the spirit of BeOS",504,246,https://news.ycombinator.com/item?id=50829167,https://olo-desktop.com/
+2026-12-10,7,Danish nonprofit Facebook alternative passed its two-year user goal in two days,397,189,https://news.ycombinator.com/item?id=50836606,https://maccus.fr/en/theta-danish-social-network/
+2026-12-10,8,Run iOS 27 as an App on Android,397,137,https://news.ycombinator.com/item?id=50833569,https://github.com/tiann/iDroid
+2026-12-10,9,.NET Framework flaw lets unauthenticated attackers run code,296,114,https://news.ycombinator.com/item?id=50828804,https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce
+2026-12-10,10,"Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",284,166,https://news.ycombinator.com/item?id=50832741,https://github.com/facebookresearch/universal-brain
