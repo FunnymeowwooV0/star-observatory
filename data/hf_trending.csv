@@ -4514,3 +4514,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-11,Spaces,8,MiniMaxAI/minimax-h3-image,604,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
 2026-12-11,Spaces,9,hugging-apps/bfs-best-face-swap,1264,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
 2026-12-11,Spaces,10,amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer,311,,Image Editing,https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer
+2026-12-12,模型,1,Qwen/Qwen4-35B-A3B,8779,269386,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-12,模型,2,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,1873,3618347,image-text-to-text,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+2026-12-12,模型,3,unsloth/Qwen4-35B-A3B-GGUF,3532,26277564,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-12,模型,4,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,3195,8804525,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-12,模型,5,ideogram-ai/Ideogram-4.6-dev,877,5285,image-to-image,https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+2026-12-12,模型,6,CohereLabs/cohere-transcribe-2.0,896,23495,automatic-speech-recognition,https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+2026-12-12,模型,7,baidu/Unlimited-SVG,3185,38963,image-text-to-text,https://huggingface.co/baidu/Unlimited-SVG
+2026-12-12,模型,8,Nanbeige/Nanbeige4.3-3B,1178,8899,text-generation,https://huggingface.co/Nanbeige/Nanbeige4.3-3B
+2026-12-12,模型,9,ideogram-ai/Ideogram-4.6-dev-Comfy,677,226219,image-to-image,https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy
+2026-12-12,模型,10,Amazon-FMR/Ergo,3074,48112,text-generation,https://huggingface.co/Amazon-FMR/Ergo
+2026-12-12,資料集,1,Vyber07/cyber-security,3200,160401,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-12,資料集,2,google/physical-engineerings-last-exam,588,944098,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-12,資料集,3,r3nzsec/air-ds-2026-001-artex-mizan-chain,350,7767,,https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+2026-12-12,資料集,4,harness-hub/UltraTerminal,508,29337,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-12,資料集,5,commoncrawl/atlantic-cc-v1.0,439,78632,,https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+2026-12-12,資料集,6,RPGForgeAI/librivox-character-voices,400,6532,,https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+2026-12-12,資料集,7,nvidia/simready-assets,2288,2588787,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-12,資料集,8,LumineResearch/Lumine2-data,480,49548,,https://huggingface.co/datasets/LumineResearch/Lumine2-data
+2026-12-12,資料集,9,liumindmind/Fable-Kawaii-3D-ThreeJS,444,39366,,https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS
+2026-12-12,資料集,10,ArnieRamesh/CounterStrike-Dataset,449,50878,,https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset
+2026-12-12,Spaces,1,harness-hub/harness-leaderboard,788,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-12,Spaces,2,hf-Asdqqq/wan2-2-i2v-v3,276,,Video Generation,https://huggingface.co/spaces/hf-Asdqqq/wan2-2-i2v-v3
+2026-12-12,Spaces,3,baidu/Unlimited-SVG,303,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG
+2026-12-12,Spaces,4,kandinskylab/Kandinsky-ImageSR-2.0-Demo,432,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-12-12,Spaces,5,CohereLabs/cohere-transcribe-2.0,135,,,https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0
+2026-12-12,Spaces,6,hugging-apps/bfs-best-face-swap,1291,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-12,Spaces,7,MiniMaxAI/minimax-h3-image,612,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-12,Spaces,8,amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer,313,,Image Editing,https://huggingface.co/spaces/amisima/Qwen-2.1-Turbo-Qwen-Face-Swap-MOSS-Image-Edit-Outpaint-Qwen-Detail-Enhancer
+2026-12-12,Spaces,9,alesha-pro/moe-blogpost-ru,97,,Other,https://huggingface.co/spaces/alesha-pro/moe-blogpost-ru
+2026-12-12,Spaces,10,ukisai/swift-qwen4-35b-countdown,50,,Other,https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown
