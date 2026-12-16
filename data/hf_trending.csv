@@ -4634,3 +4634,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-16,Spaces,8,kandinskylab/Kandinsky-ImageSR-2.0-Demo,458,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
 2026-12-16,Spaces,9,ukisai/swift-qwen4-35b-countdown,55,,Other,https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown
 2026-12-16,Spaces,10,webml-community/Qwen4-WebGPU,137,,Chatbots,https://huggingface.co/spaces/webml-community/Qwen4-WebGPU
+2026-12-16,模型,1,deepseek-ai/DeepSeek-V4.1-Flash-1214,3061,22018,image-text-to-text,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+2026-12-16,模型,2,Qwen/Qwen4-35B-A3B,10043,331870,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-16,模型,3,ideogram-ai/Ideogram-4.6-dev,1248,7989,image-to-image,https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+2026-12-16,模型,4,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,3926,12116254,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-16,模型,5,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,2310,4766974,image-text-to-text,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+2026-12-16,模型,6,unsloth/Qwen4-35B-A3B-GGUF,4074,31858394,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-16,模型,7,ACE-Music/ACE-Music-V1-Flash,918,6745,text-to-audio,https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
+2026-12-16,模型,8,ideogram-ai/Ideogram-4.6-dev-Comfy,1077,384341,image-to-image,https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy
+2026-12-16,模型,9,Nanbeige/Nanbeige4.3-3B,1617,14787,text-generation,https://huggingface.co/Nanbeige/Nanbeige4.3-3B
+2026-12-16,模型,10,ukisai/Swift-Qwen4-35B-A3B,596,4050,image-text-to-text,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B
+2026-12-16,資料集,1,Vyber07/cyber-security,3433,164008,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-16,資料集,2,google/physical-engineerings-last-exam,762,998700,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-16,資料集,3,harness-hub/UltraTerminal,638,37173,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-16,資料集,4,r3nzsec/air-ds-2026-001-artex-mizan-chain,432,9944,,https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+2026-12-16,資料集,5,RPGForgeAI/librivox-character-voices,489,13940,,https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+2026-12-16,資料集,6,commoncrawl/atlantic-cc-v1.0,549,106859,,https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+2026-12-16,資料集,7,nvidia/simready-assets,2405,2407183,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-16,資料集,8,AmphionLive/EmiliaDuplex,339,99988,,https://huggingface.co/datasets/AmphionLive/EmiliaDuplex
+2026-12-16,資料集,9,MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x,982,4692,,https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x
+2026-12-16,資料集,10,harness-hub/UltraCyber,365,4147,,https://huggingface.co/datasets/harness-hub/UltraCyber
+2026-12-16,Spaces,1,harness-hub/harness-leaderboard,841,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-16,Spaces,2,hugging-apps/bfs-best-face-swap,1373,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-16,Spaces,3,ideogram-ai/ideogram-4.6,94,,Image Generation,https://huggingface.co/spaces/ideogram-ai/ideogram-4.6
+2026-12-16,Spaces,4,MiniMaxAI/minimax-h3-image,654,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-16,Spaces,5,ACE-Music/ACE-Music-V1-Flash,69,,Other,https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash
+2026-12-16,Spaces,6,baidu/Unlimited-SVG,333,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG
+2026-12-16,Spaces,7,ukisai/swift-qwen4-35b-countdown,55,,Other,https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown
+2026-12-16,Spaces,8,Lakonik/pi-H3,512,,Video Generation,https://huggingface.co/spaces/Lakonik/pi-H3
+2026-12-16,Spaces,9,kandinskylab/Kandinsky-ImageSR-2.0-Demo,467,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
+2026-12-16,Spaces,10,CohereLabs/cohere-transcribe-2.0,173,,Other,https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0

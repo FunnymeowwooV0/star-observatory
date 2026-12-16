@@ -1632,3 +1632,13 @@ date,rank,repo,new_stars,total_stars,language,url,description
 2026-12-16,8,danieldaeschle/rusty-teams,616,1715,Rust,https://github.com/danieldaeschle/rusty-teams,"A fast, native Microsoft Teams chat client."
 2026-12-16,9,obra/superpowers,589,338414,Shell,https://github.com/obra/superpowers,An agentic skills framework & software development methodology that works.
 2026-12-16,10,openai/plugins,232,9083,JavaScript,https://github.com/openai/plugins,OpenAI Plugins
+2026-12-16,1,BitterSecurity/Decepticon,2615,17166,Python,https://github.com/BitterSecurity/Decepticon,Autonomous Hacking Agent for Red Team
+2026-12-16,2,heygen-com/hyperframes,2126,107799,TypeScript,https://github.com/heygen-com/hyperframes,"Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+2026-12-16,3,mattpocock/skills,1313,348979,Shell,https://github.com/mattpocock/skills,Skills for Real Engineers. Straight from my .agents directory.
+2026-12-16,4,horizon-rust/horizon,1040,14474,Rust,https://github.com/horizon-rust/horizon,Minecraft 26.3 rewritten in Rust.
+2026-12-16,5,danieldaeschle/rusty-teams,830,2234,Rust,https://github.com/danieldaeschle/rusty-teams,"A fast, native Microsoft Teams chat client."
+2026-12-16,6,openai/plugins,621,9493,JavaScript,https://github.com/openai/plugins,OpenAI Plugins
+2026-12-16,7,Zaneris/passenger,521,1664,C#,https://github.com/Zaneris/passenger,"An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+2026-12-16,8,jamwithai/production-agentic-rag-course,170,10687,Python,https://github.com/jamwithai/production-agentic-rag-course,
+2026-12-16,9,shanraisshan/claude-code-best-practice,160,70679,HTML,https://github.com/shanraisshan/claude-code-best-practice,from vibe coding to agentic engineering - practice makes claude perfect
+2026-12-16,10,aquasecurity/trivy,48,40303,Go,https://github.com/aquasecurity/trivy,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
