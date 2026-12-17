@@ -4664,3 +4664,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-16,Spaces,8,Lakonik/pi-H3,512,,Video Generation,https://huggingface.co/spaces/Lakonik/pi-H3
 2026-12-16,Spaces,9,kandinskylab/Kandinsky-ImageSR-2.0-Demo,467,,Image Upscaling,https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo
 2026-12-16,Spaces,10,CohereLabs/cohere-transcribe-2.0,173,,Other,https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0
+2026-12-17,模型,1,deepseek-ai/DeepSeek-V4.1-Flash-1214,3358,44508,image-text-to-text,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+2026-12-17,模型,2,Qwen/Qwen4-35B-A3B,10223,355962,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-17,模型,3,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,4078,13017502,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-17,模型,4,ACE-Music/ACE-Music-V1-Flash,1008,7849,text-to-audio,https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
+2026-12-17,模型,5,ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF,2387,5044120,image-text-to-text,https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+2026-12-17,模型,6,unsloth/Qwen4-35B-A3B-GGUF,4162,33426285,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-17,模型,7,ideogram-ai/Ideogram-4.6-dev,1319,8624,image-to-image,https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+2026-12-17,模型,8,ideogram-ai/Ideogram-4.6-dev-Comfy,1160,409761,image-to-image,https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy
+2026-12-17,模型,9,ukisai/Swift-Qwen4-35B-A3B,635,4901,image-text-to-text,https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B
+2026-12-17,模型,10,SteelmanLabs/Dexter-1-0.8B,577,2962,robotics,https://huggingface.co/SteelmanLabs/Dexter-1-0.8B
+2026-12-17,資料集,1,Vyber07/cyber-security,3505,165279,,https://huggingface.co/datasets/Vyber07/cyber-security
+2026-12-17,資料集,2,google/physical-engineerings-last-exam,814,1003957,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-17,資料集,3,harness-hub/UltraTerminal,673,40061,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-17,資料集,4,RPGForgeAI/librivox-character-voices,513,14932,,https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+2026-12-17,資料集,5,commoncrawl/atlantic-cc-v1.0,574,128860,,https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+2026-12-17,資料集,6,r3nzsec/air-ds-2026-001-artex-mizan-chain,460,10379,,https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+2026-12-17,資料集,7,DSFFGFG456/fable-5-coding-and-debugging-traces,163,3800,,https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces
+2026-12-17,資料集,8,nvidia/simready-assets,2426,2406801,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-17,資料集,9,MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x,1012,4769,,https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x
+2026-12-17,資料集,10,biglam/historical-newspaper-photographs,185,3110,,https://huggingface.co/datasets/biglam/historical-newspaper-photographs
+2026-12-17,Spaces,1,harness-hub/harness-leaderboard,870,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-17,Spaces,2,hugging-apps/bfs-best-face-swap,1392,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-17,Spaces,3,ACE-Music/ACE-Music-V1-Flash,79,,Other,https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash
+2026-12-17,Spaces,4,MiniMaxAI/minimax-h3-image,663,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-17,Spaces,5,pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle,82,,Video Generation,https://huggingface.co/spaces/pingolito8/wan2-2-fp8da-aoti-preview-2c-finishingdoggystyle
+2026-12-17,Spaces,6,ideogram-ai/ideogram-4.6,103,,Image Generation,https://huggingface.co/spaces/ideogram-ai/ideogram-4.6
+2026-12-17,Spaces,7,Lakonik/pi-H3,530,,Video Generation,https://huggingface.co/spaces/Lakonik/pi-H3
+2026-12-17,Spaces,8,ukisai/swift-qwen4-35b-countdown,54,,Other,https://huggingface.co/spaces/ukisai/swift-qwen4-35b-countdown
+2026-12-17,Spaces,9,CohereLabs/cohere-transcribe-2.0,180,,Other,https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0
+2026-12-17,Spaces,10,baidu/Unlimited-SVG,338,,Image Generation,https://huggingface.co/spaces/baidu/Unlimited-SVG

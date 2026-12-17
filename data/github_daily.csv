@@ -1642,3 +1642,13 @@ date,rank,repo,new_stars,total_stars,language,url,description
 2026-12-16,8,jamwithai/production-agentic-rag-course,170,10687,Python,https://github.com/jamwithai/production-agentic-rag-course,
 2026-12-16,9,shanraisshan/claude-code-best-practice,160,70679,HTML,https://github.com/shanraisshan/claude-code-best-practice,from vibe coding to agentic engineering - practice makes claude perfect
 2026-12-16,10,aquasecurity/trivy,48,40303,Go,https://github.com/aquasecurity/trivy,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+2026-12-17,1,BitterSecurity/Decepticon,2614,18286,Python,https://github.com/BitterSecurity/Decepticon,Autonomous Hacking Agent for Red Team
+2026-12-17,2,heygen-com/hyperframes,2118,109029,TypeScript,https://github.com/heygen-com/hyperframes,"Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+2026-12-17,3,mattpocock/skills,1313,349970,Shell,https://github.com/mattpocock/skills,Skills for Real Engineers. Straight from my .agents directory.
+2026-12-17,4,horizon-rust/horizon,1040,14958,Rust,https://github.com/horizon-rust/horizon,Minecraft 26.3 rewritten in Rust.
+2026-12-17,5,danieldaeschle/rusty-teams,825,2744,Rust,https://github.com/danieldaeschle/rusty-teams,"A fast, native Microsoft Teams chat client."
+2026-12-17,6,shanraisshan/claude-code-best-practice,753,71642,HTML,https://github.com/shanraisshan/claude-code-best-practice,from vibe coding to agentic engineering - practice makes claude perfect
+2026-12-17,7,openai/plugins,620,10440,JavaScript,https://github.com/openai/plugins,OpenAI Plugins
+2026-12-17,8,Zaneris/passenger,523,1974,C#,https://github.com/Zaneris/passenger,"An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents."
+2026-12-17,9,jamwithai/production-agentic-rag-course,173,11034,Python,https://github.com/jamwithai/production-agentic-rag-course,
+2026-12-17,10,aquasecurity/trivy,48,40584,Go,https://github.com/aquasecurity/trivy,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
