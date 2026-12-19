@@ -1662,3 +1662,13 @@ date,rank,repo,new_stars,total_stars,language,url,description
 2026-12-18,8,gofiber/fiber,385,41029,Go,https://github.com/gofiber/fiber,⚡️ Express inspired web framework written in Go
 2026-12-18,9,aquasecurity/trivy,369,40889,Go,https://github.com/aquasecurity/trivy,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
 2026-12-18,10,google-gemini/gemini-skills,265,6157,Python,https://github.com/google-gemini/gemini-skills,"Skills for the Gemini API, SDK and model/agent interactions"
+2026-12-19,1,mattpocock/skills,1243,352255,Shell,https://github.com/mattpocock/skills,Skills for Real Engineers. Straight from my .agents directory.
+2026-12-19,2,shanraisshan/claude-code-best-practice,1184,73733,HTML,https://github.com/shanraisshan/claude-code-best-practice,from vibe coding to agentic engineering - practice makes claude perfect
+2026-12-19,3,openai/plugins,1136,12083,JavaScript,https://github.com/openai/plugins,OpenAI Plugins
+2026-12-19,4,commaai/openpilot,719,65899,Python,https://github.com/commaai/openpilot,"openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+2026-12-19,5,google-gemini/gemini-skills,718,6667,Python,https://github.com/google-gemini/gemini-skills,"Skills for the Gemini API, SDK and model/agent interactions"
+2026-12-19,6,obra/superpowers,712,340529,Shell,https://github.com/obra/superpowers,An agentic skills framework & software development methodology that works.
+2026-12-19,7,Leonxlnx/cinetic,677,4256,TypeScript,https://github.com/Leonxlnx/cinetic,"Cinematic launch films and motion design from code, directed by your coding agent."
+2026-12-19,8,aquasecurity/trivy,323,41147,Go,https://github.com/aquasecurity/trivy,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
+2026-12-19,9,unitycatalog/unitycatalog,68,4097,Java,https://github.com/unitycatalog/unitycatalog,"Open, Multi-modal Catalog for Data & AI"
+2026-12-19,10,NVIDIA/physicsnemo,38,3870,Python,https://github.com/NVIDIA/physicsnemo,"PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
