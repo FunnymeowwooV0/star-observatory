@@ -1672,3 +1672,13 @@ date,rank,repo,new_stars,total_stars,language,url,description
 2026-12-19,8,aquasecurity/trivy,323,41147,Go,https://github.com/aquasecurity/trivy,"Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more"
 2026-12-19,9,unitycatalog/unitycatalog,68,4097,Java,https://github.com/unitycatalog/unitycatalog,"Open, Multi-modal Catalog for Data & AI"
 2026-12-19,10,NVIDIA/physicsnemo,38,3870,Python,https://github.com/NVIDIA/physicsnemo,"PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+2026-12-20,1,Leonxlnx/cinetic,1319,5592,TypeScript,https://github.com/Leonxlnx/cinetic,"Cinematic launch films and motion design from code, directed by your coding agent."
+2026-12-20,2,mattpocock/skills,1170,353212,Shell,https://github.com/mattpocock/skills,Skills for Real Engineers. Straight from my .agents directory.
+2026-12-20,3,fastrepl/anarlog,595,11193,Rust,https://github.com/fastrepl/anarlog,"Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+2026-12-20,4,google-gemini/gemini-skills,464,7196,Python,https://github.com/google-gemini/gemini-skills,"Skills for the Gemini API, SDK and model/agent interactions"
+2026-12-20,5,commaai/openpilot,382,66264,Python,https://github.com/commaai/openpilot,"openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars."
+2026-12-20,6,google/GNM,351,3185,Python,https://github.com/google/GNM,"An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+2026-12-20,7,NVIDIA/physicsnemo,304,4177,Python,https://github.com/NVIDIA/physicsnemo,"PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models"
+2026-12-20,8,0x4m4/hexstrike-ai,299,15847,Python,https://github.com/0x4m4/hexstrike-ai,"HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities."
+2026-12-20,9,immich-app/immich,165,122440,TypeScript,https://github.com/immich-app/immich,High performance self-hosted photo and video management solution.
+2026-12-20,10,seemoo-lab/openhaystack,128,15041,Swift,https://github.com/seemoo-lab/openhaystack,Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
