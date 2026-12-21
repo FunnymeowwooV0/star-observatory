@@ -4784,3 +4784,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-20,Spaces,8,Poij3012/Myspace,66,,Image Generation,https://huggingface.co/spaces/Poij3012/Myspace
 2026-12-20,Spaces,9,HuggingFaceTB/smol-training-playbook,3484,,Other,https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook
 2026-12-20,Spaces,10,ideogram-ai/ideogram-4.6,115,,Image Generation,https://huggingface.co/spaces/ideogram-ai/ideogram-4.6
+2026-12-21,模型,1,deepseek-ai/DeepSeek-V4.1-Flash-1214,4372,121760,image-text-to-text,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+2026-12-21,模型,2,mistralai/NemoChonk-Nano-95B-A7B-Preview,2041,20465,image-text-to-text,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+2026-12-21,模型,3,meta-models/Muse-Glimmer-1.5-30B,1148,14907,image-text-to-text,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+2026-12-21,模型,4,Qwen/Qwen4-35B-A3B,10960,439362,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-21,模型,5,mistralai/NemoChonk-Flash-422B-A24B-Preview,759,5548,image-text-to-text,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+2026-12-21,模型,6,apple/FLiTo,659,0,image-to-3d,https://huggingface.co/apple/FLiTo
+2026-12-21,模型,7,LoyalAI/loyal-6gb,650,265439,text-generation,https://huggingface.co/LoyalAI/loyal-6gb
+2026-12-21,模型,8,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,4521,15903735,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-21,模型,9,nvidia/Nemotron-Labs-Cascade-3-30B-A3B,516,4868,text-generation,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+2026-12-21,模型,10,unsloth/Qwen4-35B-A3B-GGUF,4483,38873202,image-text-to-text,https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+2026-12-21,資料集,1,google/physical-engineerings-last-exam,1007,924678,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-21,資料集,2,harness-hub/UltraTerminal,802,68634,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-21,資料集,3,cyberplayground-bench/cyberplayground,164,4544,,https://huggingface.co/datasets/cyberplayground-bench/cyberplayground
+2026-12-21,資料集,4,DSFFGFG456/fable-5-coding-and-debugging-traces,307,7734,,https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces
+2026-12-21,資料集,5,r3nzsec/air-ds-2026-001-artex-mizan-chain,573,11306,,https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+2026-12-21,資料集,6,ernie-research/Unlimited-SVG-Bench,172,8231,,https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench
+2026-12-21,資料集,7,RPGForgeAI/librivox-character-voices,598,23739,,https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+2026-12-21,資料集,8,nvidia/simready-assets,2507,2522665,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-21,資料集,9,baselabs/nibbling-environments,171,1702,,https://huggingface.co/datasets/baselabs/nibbling-environments
+2026-12-21,資料集,10,gaia-benchmark/GAIA,1434,32258,,https://huggingface.co/datasets/gaia-benchmark/GAIA
+2026-12-21,Spaces,1,harness-hub/harness-leaderboard,955,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-21,Spaces,2,hugging-apps/bfs-best-face-swap,1454,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-21,Spaces,3,Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora,124,,Video Generation,https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora
+2026-12-21,Spaces,4,Lakonik/pi-H3,556,,Video Generation,https://huggingface.co/spaces/Lakonik/pi-H3
+2026-12-21,Spaces,5,MiniMaxAI/minimax-h3-image,711,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-21,Spaces,6,ACE-Music/ACE-Music-V1-Flash,128,,Other,https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash
+2026-12-21,Spaces,7,Poij3012/Myspace,87,,Image Generation,https://huggingface.co/spaces/Poij3012/Myspace
+2026-12-21,Spaces,8,Amazon-FAR/Ora,50,,Chatbots,https://huggingface.co/spaces/Amazon-FAR/Ora
+2026-12-21,Spaces,9,Daankular/qwen-image-2.1-uncensored-aio-loras,406,,Image Generation,https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras
+2026-12-21,Spaces,10,HuggingFaceTB/smol-training-playbook,3487,,Other,https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook
