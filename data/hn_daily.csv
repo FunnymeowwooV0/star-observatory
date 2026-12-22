@@ -1699,3 +1699,13 @@ date,rank,title,points,comments,hn_url,url
 2026-12-21,8,Anthropic to block Claude from being used to pretrain new AI models,370,74,https://news.ycombinator.com/item?id=50984048,https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html
 2026-12-21,9,40C3 – Schedule Calendar,237,44,https://news.ycombinator.com/item?id=50975293,https://fahrplan.events.ccc.de/congress/2026/fahrplan/
 2026-12-21,10,Unexpected goal drift during use of an internal model,194,165,https://news.ycombinator.com/item?id=50982847,https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+2026-12-22,1,"""I can't give you that tokenizer""",1702,502,https://news.ycombinator.com/item?id=50999227,https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
+2026-12-22,2,Opus 5.6 and Sonnet 5.6,1132,1255,https://news.ycombinator.com/item?id=50995718,https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+2026-12-22,3,Pi Roam,779,222,https://news.ycombinator.com/item?id=50993391,https://pi.dev/roam
+2026-12-22,4,Upload your agent logs to accelerate open-source LLM research,644,238,https://news.ycombinator.com/item?id=50996047,https://commontraces.org/
+2026-12-22,5,Google Antigravity on Android and iOS,457,150,https://news.ycombinator.com/item?id=50994007,https://antigravity.google/blog/antigravity-mobile/
+2026-12-22,6,DeepSeek prices may be causing Anthropic to influence government regulations,448,180,https://news.ycombinator.com/item?id=51000839,https://mutable.cc/blog/deepseek-is-crushing-anthropic/
+2026-12-22,7,Kimi K3.2 Flash,448,94,https://news.ycombinator.com/item?id=51000756,https://www.kimi.ai/blog/kimi-k3-2-flash
+2026-12-22,8,Working on Servo and improving the web platform for everyone,440,141,https://news.ycombinator.com/item?id=50988234,https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/
+2026-12-22,9,Opus 5.6 blocks any research in number theory and algebraic geometry,413,82,https://news.ycombinator.com/item?id=50999499,https://twitter.com/littmath/status/2135122318204526837
+2026-12-22,10,"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",326,54,https://news.ycombinator.com/item?id=50999634,https://simonwillison.net/2026/Dec/21/claude-5-6/

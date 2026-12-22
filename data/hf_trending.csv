@@ -4814,3 +4814,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-21,Spaces,8,Amazon-FAR/Ora,50,,Chatbots,https://huggingface.co/spaces/Amazon-FAR/Ora
 2026-12-21,Spaces,9,Daankular/qwen-image-2.1-uncensored-aio-loras,406,,Image Generation,https://huggingface.co/spaces/Daankular/qwen-image-2.1-uncensored-aio-loras
 2026-12-21,Spaces,10,HuggingFaceTB/smol-training-playbook,3487,,Other,https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook
+2026-12-22,模型,1,mistralai/NemoChonk-Nano-95B-A7B-Preview,2267,24547,image-text-to-text,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+2026-12-22,模型,2,deepseek-ai/DeepSeek-V4.1-Flash-1214,4582,134345,image-text-to-text,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+2026-12-22,模型,3,meta-models/Muse-Glimmer-1.5-30B,1362,24309,image-text-to-text,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+2026-12-22,模型,4,Qwen/Qwen4-35B-A3B,11146,455790,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-22,模型,5,mistralai/NemoChonk-Flash-422B-A24B-Preview,829,6537,image-text-to-text,https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview
+2026-12-22,模型,6,nvidia/Nemotron-Labs-Cascade-3-30B-A3B,764,7907,text-generation,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+2026-12-22,模型,7,apple/FLiTo,785,0,image-to-3d,https://huggingface.co/apple/FLiTo
+2026-12-22,模型,8,LoyalAI/loyal-6gb,756,302373,text-generation,https://huggingface.co/LoyalAI/loyal-6gb
+2026-12-22,模型,9,unsloth/Muse-Glimmer-1.5-30B-GGUF,666,1540448,image-text-to-text,https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF
+2026-12-22,模型,10,AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF,4646,16469910,image-text-to-text,https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF
+2026-12-22,資料集,1,google/physical-engineerings-last-exam,1063,866589,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-22,資料集,2,harness-hub/UltraTerminal,838,78939,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-22,資料集,3,maurienne-ai/annas_archive_index_2026-02-08_parquet,71,0,,https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet
+2026-12-22,資料集,4,cyberplayground-bench/cyberplayground,215,7155,,https://huggingface.co/datasets/cyberplayground-bench/cyberplayground
+2026-12-22,資料集,5,DSFFGFG456/fable-5-coding-and-debugging-traces,346,8925,,https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces
+2026-12-22,資料集,6,r3nzsec/air-ds-2026-001-artex-mizan-chain,604,11523,,https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+2026-12-22,資料集,7,ernie-research/Unlimited-SVG-Bench,203,8725,,https://huggingface.co/datasets/ernie-research/Unlimited-SVG-Bench
+2026-12-22,資料集,8,RPGForgeAI/librivox-character-voices,632,24378,,https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices
+2026-12-22,資料集,9,baselabs/nibbling-environments,200,1806,,https://huggingface.co/datasets/baselabs/nibbling-environments
+2026-12-22,資料集,10,nvidia/simready-assets,2533,2532579,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-22,Spaces,1,harness-hub/harness-leaderboard,985,,Data Visualization,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-22,Spaces,2,Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora,158,,Video Generation,https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora
+2026-12-22,Spaces,3,hugging-apps/bfs-best-face-swap,1469,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-22,Spaces,4,facebook/ActionMeshV2,85,,3D Modeling,https://huggingface.co/spaces/facebook/ActionMeshV2
+2026-12-22,Spaces,5,HuggingFaceTB/smol-training-playbook,3526,,Other,https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook
+2026-12-22,Spaces,6,Poij3012/Myspace,105,,Image Generation,https://huggingface.co/spaces/Poij3012/Myspace
+2026-12-22,Spaces,7,Amazon-FAR/Ora,70,,Chatbots,https://huggingface.co/spaces/Amazon-FAR/Ora
+2026-12-22,Spaces,8,Lakonik/pi-H3,558,,Video Generation,https://huggingface.co/spaces/Lakonik/pi-H3
+2026-12-22,Spaces,9,MiniMaxAI/minimax-h3-image,718,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-22,Spaces,10,ACE-Music/ACE-Music-V1-Flash,131,,Music Generation,https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash
