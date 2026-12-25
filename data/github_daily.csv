@@ -1722,3 +1722,13 @@ date,rank,repo,new_stars,total_stars,language,url,description
 2026-12-24,8,n8n-io/n8n,139,215251,TypeScript,https://github.com/n8n-io/n8n,"Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
 2026-12-24,9,vllm-project/vllm,55,99469,Python,https://github.com/vllm-project/vllm,A high-throughput and memory-efficient inference and serving engine for LLMs
 2026-12-24,10,golang/go,45,138446,Go,https://github.com/golang/go,The Go programming language
+2026-12-25,1,stablyai/orca,3035,211849,TypeScript,https://github.com/stablyai/orca,"Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+2026-12-25,2,NVIDIA/NOCA,1669,12582,Python,https://github.com/NVIDIA/NOCA,"NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines."
+2026-12-25,3,nextlevelbuilder/ui-ux-pro-max-skill,1251,170622,Python,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+2026-12-25,4,pingdotgg/t3code,1051,111351,TypeScript,https://github.com/pingdotgg/t3code,"The best way to control Claude Code, Codex and more from any computer or phone"
+2026-12-25,5,kalil0321/reverse-api-engineer,986,10487,Python,https://github.com/kalil0321/reverse-api-engineer,"Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+2026-12-25,6,google-gemini/demolab,560,9632,JavaScript,https://github.com/google-gemini/demolab,"Skills, prompts, and scripts used to build and reproduce Gemini model demos"
+2026-12-25,7,hacksider/Deep-Live-Cam,450,102153,Python,https://github.com/hacksider/Deep-Live-Cam,real time face swap and one-click video deepfake with only a single image
+2026-12-25,8,alibaba/open-code-review,444,60972,Go,https://github.com/alibaba/open-code-review,"Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible."
+2026-12-25,9,anthropics/sandbox-runtime,435,8499,TypeScript,https://github.com/anthropics/sandbox-runtime,"A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container."
+2026-12-25,10,earendil-works/pi,422,129540,TypeScript,https://github.com/earendil-works/pi,"AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI"
