@@ -4934,3 +4934,33 @@ date,type,rank,id,likes,downloads,tag,url
 2026-12-25,Spaces,8,Amazon-FAR/Ora,93,,Chatbots,https://huggingface.co/spaces/Amazon-FAR/Ora
 2026-12-25,Spaces,9,gabrielpor/pi-H3ROS,56,,Video Generation,https://huggingface.co/spaces/gabrielpor/pi-H3ROS
 2026-12-25,Spaces,10,MiniMaxAI/minimax-h3-image,735,,Image Generation,https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image
+2026-12-26,模型,1,meta-models/Muse-Glimmer-1.5-30B,1946,64525,image-text-to-text,https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B
+2026-12-26,模型,2,mistralai/NemoChonk-Nano-95B-A7B-Preview,2790,47052,image-text-to-text,https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview
+2026-12-26,模型,3,zai-org/GLM-5.4,874,9103,text-generation,https://huggingface.co/zai-org/GLM-5.4
+2026-12-26,模型,4,nvidia/Nemotron-Labs-Cascade-3-30B-A3B,1101,18818,text-generation,https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+2026-12-26,模型,5,deepseek-ai/DeepSeek-V4.1-Flash-1214,5122,210061,image-text-to-text,https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+2026-12-26,模型,6,Qwen/Qwen4-35B-A3B,11744,536454,image-text-to-text,https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-26,模型,7,unsloth/Muse-Glimmer-1.5-30B-GGUF,968,3129709,image-text-to-text,https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF
+2026-12-26,模型,8,AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF,1115,3696798,image-text-to-text,https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF
+2026-12-26,模型,9,FermionResearch/Neutrino-2,450,5666,text-generation,https://huggingface.co/FermionResearch/Neutrino-2
+2026-12-26,模型,10,apple/FLiTo,1032,91089,image-to-3d,https://huggingface.co/apple/FLiTo
+2026-12-26,資料集,1,aimar00/OpenFrontier-10K,519,1968,,https://huggingface.co/datasets/aimar00/OpenFrontier-10K
+2026-12-26,資料集,2,maurienne-ai/annas_archive_index_2026-02-08_parquet,332,18163,,https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet
+2026-12-26,資料集,3,google/physical-engineerings-last-exam,803,860354,,https://huggingface.co/datasets/google/physical-engineerings-last-exam
+2026-12-26,資料集,4,cyberplayground-bench/cyberplayground,321,16816,,https://huggingface.co/datasets/cyberplayground-bench/cyberplayground
+2026-12-26,資料集,5,harness-hub/UltraTerminal,953,94372,,https://huggingface.co/datasets/harness-hub/UltraTerminal
+2026-12-26,資料集,6,uchicagobooth/SWE-Decision,120,3388,,https://huggingface.co/datasets/uchicagobooth/SWE-Decision
+2026-12-26,資料集,7,DSFFGFG456/fable-5-coding-and-debugging-traces,458,12309,,https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces
+2026-12-26,資料集,8,nvidia/simready-assets,2648,2596552,,https://huggingface.co/datasets/nvidia/simready-assets
+2026-12-26,資料集,9,lllab/LLScenes,133,18489,,https://huggingface.co/datasets/lllab/LLScenes
+2026-12-26,資料集,10,maurienne-ai/annas_archive_index_2026-02-08_raw,110,2794,,https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw
+2026-12-26,Spaces,1,OpenEvals/local-llm-leaderboard,1107,,Data Visualization,https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard
+2026-12-26,Spaces,2,harness-hub/harness-leaderboard,1091,,Other,https://huggingface.co/spaces/harness-hub/harness-leaderboard
+2026-12-26,Spaces,3,Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora,273,,Video Generation,https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora
+2026-12-26,Spaces,4,Poij3012/Myspace,217,,Image Generation,https://huggingface.co/spaces/Poij3012/Myspace
+2026-12-26,Spaces,5,facebook/ActionMeshV2,126,,3D Modeling,https://huggingface.co/spaces/facebook/ActionMeshV2
+2026-12-26,Spaces,6,hugging-apps/bfs-best-face-swap,1546,,Image Editing,https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap
+2026-12-26,Spaces,7,HuggingFaceTB/smol-training-playbook,3570,,Other,https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook
+2026-12-26,Spaces,8,gabrielpor/pi-H3ROS,71,,Video Generation,https://huggingface.co/spaces/gabrielpor/pi-H3ROS
+2026-12-26,Spaces,9,PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental,98,,Image Editing,https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental
+2026-12-26,Spaces,10,Amazon-FAR/Ora,97,,Chatbots,https://huggingface.co/spaces/Amazon-FAR/Ora
