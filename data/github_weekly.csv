@@ -229,3 +229,13 @@ week,date,rank,repo,new_stars,total_stars,language,url,description
 2026-W52,2026-12-21,8,shanraisshan/claude-code-best-practice,4495,74556,HTML,https://github.com/shanraisshan/claude-code-best-practice,from vibe coding to agentic engineering - practice makes claude perfect
 2026-W52,2026-12-21,9,Leonxlnx/cinetic,4287,7460,TypeScript,https://github.com/Leonxlnx/cinetic,"Cinematic launch films and motion design from code, directed by your coding agent."
 2026-W52,2026-12-21,10,openai/plugins,3746,12510,JavaScript,https://github.com/openai/plugins,OpenAI Plugins
+2026-W53,2026-12-28,1,Ray-lea/Argus,11111,40626,Rust,https://github.com/Ray-lea/Argus,"现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
+2026-W53,2026-12-28,2,Leonxlnx/cinetic,8024,14733,TypeScript,https://github.com/Leonxlnx/cinetic,"Cinematic launch films and motion design from code, directed by your coding agent."
+2026-W53,2026-12-28,3,kalil0321/reverse-api-engineer,7331,14197,Python,https://github.com/kalil0321/reverse-api-engineer,"Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode."
+2026-W53,2026-12-28,4,google/GNM,6797,10800,Python,https://github.com/google/GNM,"An open ecosystem of parametric human models and perception stacks, starting with GNM Head."
+2026-W53,2026-12-28,5,Thysrael/Horizon,4365,21765,Python,https://github.com/Thysrael/Horizon,"📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+2026-W53,2026-12-28,6,openhackai/OpenHack,3707,6326,TypeScript,https://github.com/openhackai/OpenHack,The #1 Open Source Pentest Harness
+2026-W53,2026-12-28,7,fastrepl/anarlog,3474,15009,Rust,https://github.com/fastrepl/anarlog,"Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola."
+2026-W53,2026-12-28,8,HKUDS/Vibe-Trading,3217,44412,Python,https://github.com/HKUDS/Vibe-Trading,"""Vibe-Trading: Your Personal Trading Agent"""
+2026-W53,2026-12-28,9,hacksider/Deep-Live-Cam,2940,102766,Python,https://github.com/hacksider/Deep-Live-Cam,real time face swap and one-click video deepfake with only a single image
+2026-W53,2026-12-28,10,sickn33/agentic-awesome-skills,2930,55552,Python,https://github.com/sickn33/agentic-awesome-skills,"4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
