@@ -7,128 +7,128 @@
 
 ---
 
-## 今日榜單 · 2026-12-28
-_更新於 2026-12-28 15:39 UTC+08:00_
+## 今日榜單 · 2026-12-29
+_更新於 2026-12-29 15:51 UTC+08:00_
 
 ### 🐙 GitHub 本日新增星 Top 10
 
 | # | Repo | ⭐ 新增 | 總星 | 語言 | 說明 |
 |:-:|------|-------:|-----:|:----:|------|
-| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +1,913 | 127,536 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitte |
-| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | +1,579 | 21,732 | Python | 📡 Your personal AI news radar. Less noise, more signal. / 用 AI 构建你专属的新闻雷 |
-| 3 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | +1,529 | 15,341 | JavaScript | We're rebuilding and open-sourcing the world’s software from scratch. |
-| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | +963 | 87,580 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready ma |
-| 5 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +770 | 9,621 | Python | Agent skills that turn a request into 2D game art: characters, moves, ma |
-| 6 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | +675 | 8,331 | Python | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write h |
-| 7 | [google/or-tools](https://github.com/google/or-tools) | +649 | 16,164 | C++ | Google's Operations Research tools: |
-| 8 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | +504 | 11,486 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model de |
-| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | +230 | 8,338 | Python | A Python framework for GPU-accelerated simulation, robotics, and machine |
-| 10 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | +227 | 1,429 | Python | Open-source anti-detect fingerprint browser built on patched Chromium —  |
+| 1 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | +2,232 | 129,247 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitte |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | +1,853 | 23,057 | Python | 📡 Your personal AI news radar. Less noise, more signal. / 用 AI 构建你专属的新闻雷 |
+| 3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +1,546 | 28,861 | Python | Autonomous Hacking Agent for Red Team |
+| 4 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | +1,492 | 11,596 | Python | Agent skills that turn a request into 2D game art: characters, moves, ma |
+| 5 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | +1,071 | 88,698 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready ma |
+| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | +920 | 2,876 | TypeScript | Bring agents to mobile. Deploy real iPhones and Android devices in the c |
+| 7 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | +910 | 9,180 | Python | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write h |
+| 8 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | +841 | 4,382 | Rust | Open source WeChat client alternative for desktop, CLI, API & AI agents  |
+| 9 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | +680 | 8,851 | Python | A Python framework for GPU-accelerated simulation, robotics, and machine |
+| 10 | [google/or-tools](https://github.com/google/or-tools) | +605 | 16,738 | C++ | Google's Operations Research tools: |
 
 ### 🤗 Hugging Face 熱門模型 Top 10
 
 | # | 名稱 | ❤️ Likes | ⬇️ 下載 | 類型 |
 |:-:|------|--------:|-------:|:----:|
-| 1 | [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | 1,105 | 14,124 | text-generation |
-| 2 | [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | 2,210 | 83,905 | image-text-to-text |
-| 3 | [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 2,988 | 52,407 | image-text-to-text |
-| 4 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 12,016 | 567,520 | image-text-to-text |
-| 5 | [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | 745 | 0 | automatic-speech-recognition |
-| 6 | [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) | 649 | 12,050 | text-generation |
-| 7 | [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 5,349 | 235,891 | image-text-to-text |
-| 8 | [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) | 1,238 | 22,136 | text-generation |
-| 9 | [ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF) | 605 | 1,166,392 | image-text-to-text |
-| 10 | [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) | 461 | 2,934 | image-text-to-text |
+| 1 | [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) | 1,263 | 0 | automatic-speech-recognition |
+| 2 | [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4) | 1,252 | 16,497 | text-generation |
+| 3 | [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B) | 2,320 | 90,848 | image-text-to-text |
+| 4 | [FermionResearch/Neutrino-2](https://huggingface.co/FermionResearch/Neutrino-2) | 751 | 14,797 | text-generation |
+| 5 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 12,198 | 582,664 | image-text-to-text |
+| 6 | [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) | 3,108 | 55,069 | image-text-to-text |
+| 7 | [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | 5,485 | 246,100 | image-text-to-text |
+| 8 | [neuphonic/neutts-mini-1](https://huggingface.co/neuphonic/neutts-mini-1) | 643 | 11,747 | text-to-speech |
+| 9 | [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) | 547 | 4,141 | image-text-to-text |
+| 10 | [tencent/Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash) | 547 | 7,959 | image-text-to-text |
 
 ### 🤗 Hugging Face 熱門資料集 Top 10
 
 | # | 名稱 | ❤️ Likes | ⬇️ 下載 | 類型 |
 |:-:|------|--------:|-------:|:----:|
-| 1 | [aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K) | 670 | 4,090 | — |
-| 2 | [maurienne-ai/annas_archive_index_2026-02-08_parquet](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet) | 434 | 32,858 | — |
-| 3 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | 2,980 | 2,873,734 | — |
-| 4 | [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | 886 | 825,788 | — |
-| 5 | [uchicagobooth/SWE-Decision](https://huggingface.co/datasets/uchicagobooth/SWE-Decision) | 187 | 4,967 | — |
-| 6 | [cyberplayground-bench/cyberplayground](https://huggingface.co/datasets/cyberplayground-bench/cyberplayground) | 385 | 19,677 | — |
-| 7 | [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | 1,015 | 100,182 | — |
-| 8 | [lllab/LLScenes](https://huggingface.co/datasets/lllab/LLScenes) | 210 | 24,742 | — |
-| 9 | [DSFFGFG456/fable-5-coding-and-debugging-traces](https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces) | 519 | 13,307 | — |
-| 10 | [maurienne-ai/annas_archive_index_2026-02-08_raw](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_raw) | 179 | 3,701 | — |
+| 1 | [aimar00/OpenFrontier-10K](https://huggingface.co/datasets/aimar00/OpenFrontier-10K) | 741 | 4,957 | — |
+| 2 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | 3,154 | 3,094,289 | — |
+| 3 | [maurienne-ai/annas_archive_index_2026-02-08_parquet](https://huggingface.co/datasets/maurienne-ai/annas_archive_index_2026-02-08_parquet) | 498 | 45,236 | — |
+| 4 | [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | 943 | 826,690 | — |
+| 5 | [uchicagobooth/SWE-Decision](https://huggingface.co/datasets/uchicagobooth/SWE-Decision) | 230 | 5,507 | — |
+| 6 | [cyberplayground-bench/cyberplayground](https://huggingface.co/datasets/cyberplayground-bench/cyberplayground) | 426 | 23,377 | — |
+| 7 | [WaltonFuture/Riemann-8K-SFT](https://huggingface.co/datasets/WaltonFuture/Riemann-8K-SFT) | 160 | 1,276 | — |
+| 8 | [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | 1,061 | 105,241 | — |
+| 9 | [lllab/LLScenes](https://huggingface.co/datasets/lllab/LLScenes) | 253 | 29,731 | — |
+| 10 | [DSFFGFG456/fable-5-coding-and-debugging-traces](https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces) | 546 | 13,727 | — |
 
 ### 🤗 Hugging Face 熱門Spaces Top 10
 
 | # | 名稱 | ❤️ Likes | ⬇️ 下載 | 類型 |
 |:-:|------|--------:|-------:|:----:|
-| 1 | [OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard) | 1,353 | — | Other |
-| 2 | [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) | 1,133 | — | Code Generation |
-| 3 | [Poij3012/Myspace](https://huggingface.co/spaces/Poij3012/Myspace) | 303 | — | Image Generation |
-| 4 | [facebook/ActionMeshV2](https://huggingface.co/spaces/facebook/ActionMeshV2) | 143 | — | 3D Modeling |
-| 5 | [Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora](https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora) | 330 | — | Video Generation |
-| 6 | [hugging-apps/bfs-best-face-swap](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap) | 1,572 | — | Image Editing |
-| 7 | [HuggingFaceTB/smol-training-playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | 3,584 | — | Data Visualization |
-| 8 | [gabrielpor/pi-H3ROS](https://huggingface.co/spaces/gabrielpor/pi-H3ROS) | 116 | — | Video Generation |
-| 9 | [Amazon-FAR/Ora](https://huggingface.co/spaces/Amazon-FAR/Ora) | 115 | — | Chatbots |
-| 10 | [PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental](https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental) | 120 | — | Image Editing |
+| 1 | [OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard) | 1,507 | — | Data Visualization |
+| 2 | [Poij3012/Myspace](https://huggingface.co/spaces/Poij3012/Myspace) | 378 | — | Image Generation |
+| 3 | [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) | 1,167 | — | Data Visualization |
+| 4 | [Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora](https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora) | 364 | — | Video Generation |
+| 5 | [hugging-apps/bfs-best-face-swap](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap) | 1,603 | — | Image Editing |
+| 6 | [gabrielpor/pi-H3ROS](https://huggingface.co/spaces/gabrielpor/pi-H3ROS) | 149 | — | Video Generation |
+| 7 | [neuphonic/neutts-mini-1](https://huggingface.co/spaces/neuphonic/neutts-mini-1) | 85 | — | Speech Synthesis |
+| 8 | [HuggingFaceTB/smol-training-playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | 3,612 | — | Data Visualization |
+| 9 | [PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental](https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental) | 146 | — | Image Editing |
+| 10 | [facebook/ActionMeshV2](https://huggingface.co/spaces/facebook/ActionMeshV2) | 162 | — | 3D Modeling |
 
 ### 📰 Hacker News 頭版 Top 10(按分數)
 
 | # | 標題 | ▲ 分數 | 💬 留言 | 連結 |
 |:-:|------|-------:|-------:|:----:|
-| 1 | [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) | 1,373 | 593 | [HN](https://news.ycombinator.com/item?id=51074546) |
-| 2 | [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) | 1,017 | 294 | [HN](https://news.ycombinator.com/item?id=51080837) |
-| 3 | [New Collision Attacks on SHA-512](https://eprint.iacr.org/2026/3595) | 596 | 176 | [HN](https://news.ycombinator.com/item?id=51072633) |
-| 4 | [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/) | 547 | 97 | [HN](https://news.ycombinator.com/item?id=51075712) |
-| 5 | [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/) | 498 | 197 | [HN](https://news.ycombinator.com/item?id=51072336) |
-| 6 | [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) | 407 | 219 | [HN](https://news.ycombinator.com/item?id=51080048) |
-| 7 | [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) | 400 | 308 | [HN](https://news.ycombinator.com/item?id=51073598) |
-| 8 | [Tinyapps.org: catalog of <1.44MB software for Windows and Mac](https://tinyapps.org/) | 371 | 79 | [HN](https://news.ycombinator.com/item?id=51073734) |
-| 9 | [Anthropic engineer: "Claude should be allowed to kill in some circumstan](https://twitter.com/nicodalporto/status/2137242152950452287) | 279 | 250 | [HN](https://news.ycombinator.com/item?id=51079241) |
-| 10 | [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html) | 255 | 122 | [HN](https://news.ycombinator.com/item?id=51074580) |
+| 1 | [Time to DeClaude](https://de-claude.net/) | 1,597 | 355 | [HN](https://news.ycombinator.com/item?id=51093837) |
+| 2 | [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) | 1,018 | 2,152 | [HN](https://news.ycombinator.com/item?id=51083354) |
+| 3 | [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) | 902 | 313 | [HN](https://news.ycombinator.com/item?id=51093851) |
+| 4 | [Claymation with Three.js](https://github.com/fournarin/claymation) | 790 | 136 | [HN](https://news.ycombinator.com/item?id=51090336) |
+| 5 | [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) | 755 | 357 | [HN](https://news.ycombinator.com/item?id=51093501) |
+| 6 | [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) | 540 | 139 | [HN](https://news.ycombinator.com/item?id=51090466) |
+| 7 | [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) | 506 | 258 | [HN](https://news.ycombinator.com/item?id=51093131) |
+| 8 | [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | 435 | 298 | [HN](https://news.ycombinator.com/item?id=51097445) |
+| 9 | [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) | 422 | 121 | [HN](https://news.ycombinator.com/item?id=51092981) |
+| 10 | [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/) | 269 | 137 | [HN](https://news.ycombinator.com/item?id=51098769) |
 
 ### 🧮 OpenRouter 最新一日模型用量 Top 10
 
 | # | 模型 | Σ tokens | prompt | completion |
 |:-:|------|---------:|-------:|-----------:|
-| 1 | deepseek/deepseek-v4.1-flash-20261214 | 118,152,181,445,215 | 116,601,801,492,455 | 1,550,379,952,760 |
-| 2 | deepseek/deepseek-v4.1-flash-20261017 | 29,227,013,078,406 | 28,744,748,134,902 | 482,264,943,504 |
-| 3 | tencent/hy4.1-flash-20261224 | 13,892,897,916,874 | 13,813,066,571,964 | 79,831,344,910 |
-| 4 | deepseek/deepseek-v4.1-flash-20260910 | 10,389,225,131,045 | 10,143,479,348,966 | 245,745,782,079 |
-| 5 | openai/gpt-6-luna-20260922 | 7,748,096,200,772 | 7,392,209,252,271 | 355,886,948,501 |
-| 6 | z-ai/glm-5.3-flash-20260826 | 6,548,826,099,159 | 6,361,707,587,748 | 187,118,511,411 |
-| 7 | meta/muse-ember-1.1-20261208 | 6,506,001,847,929 | 6,399,127,228,045 | 106,874,619,884 |
-| 8 | moonshotai/kimi-k3.1-pro-20261023 | 5,201,010,105,612 | 5,137,656,089,905 | 63,354,015,707 |
-| 9 | anthropic/claude-opus-5.5-20260921 | 4,996,369,116,535 | 4,948,831,666,255 | 47,537,450,280 |
-| 10 | nvidia/nemotron-3.5-super-vl-20261015 | 3,614,275,347,208 | 3,531,336,510,479 | 82,938,836,729 |
+| 1 | deepseek/deepseek-v4.1-flash-20261214 | 125,016,307,298,303 | 123,455,633,816,815 | 1,560,673,481,488 |
+| 2 | deepseek/deepseek-v4.1-flash-20261017 | 27,639,057,420,974 | 27,193,146,831,636 | 445,910,589,338 |
+| 3 | tencent/hy4.1-flash-20261224 | 18,201,404,730,164 | 18,094,855,283,334 | 106,549,446,830 |
+| 4 | deepseek/deepseek-v4.1-flash-20260910 | 9,963,234,857,067 | 9,726,451,502,062 | 236,783,355,005 |
+| 5 | openai/gpt-6-luna-20260922 | 7,597,265,683,707 | 7,246,014,135,496 | 351,251,548,211 |
+| 6 | z-ai/glm-5.3-flash-20260826 | 6,623,892,183,832 | 6,436,369,484,184 | 187,522,699,648 |
+| 7 | meta/muse-ember-1.1-20261208 | 6,321,676,721,237 | 6,211,442,861,641 | 110,233,859,596 |
+| 8 | moonshotai/kimi-k3.1-pro-20261023 | 5,676,228,471,524 | 5,604,628,548,614 | 71,599,922,910 |
+| 9 | anthropic/claude-opus-5.5-20260921 | 4,596,480,685,310 | 4,553,523,802,078 | 42,956,883,232 |
+| 10 | nvidia/nemotron-3.5-super-vl-20261015 | 3,458,553,453,779 | 3,379,234,861,184 | 79,318,592,595 |
 
 ### 🚀 Product Hunt AI 主題 24h 票選 Top 10
 
 | # | 名稱 | 一句話 | ▲ 票數 |
 |:-:|------|--------|-------:|
-| 1 | [T3 Code v0.1.18](https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Run all your coding agents from one open source app | 216 |
-| 2 | [Tower of HN](https://www.producthunt.com/products/tower-of-hn?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Walk into Hacker News and hear the comments out loud | 148 |
-| 3 | [Reverse API Engineer](https://www.producthunt.com/products/reverse-api-engineer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Turn websites into typed API clients | 122 |
-| 4 | [Hy4.1-flash](https://www.producthunt.com/products/hunyuan-a13b?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Tencent's cost-efficient 220B model, 1M context, with vision | 112 |
-| 5 | [ElevenLabs Voice Design v4](https://www.producthunt.com/products/elevenlabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Create realistic AI voices from a simple text description | 99 |
-| 6 | [Canva Dream Lab](https://www.producthunt.com/products/canva?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Canva's rebuilt AI studio for image, video and audio | 99 |
-| 7 | [Learning Loop Lab](https://www.producthunt.com/products/learning-loop-lab?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | AI with moving diagrams | 92 |
-| 8 | [KineForge Walker](https://www.producthunt.com/products/kineforge-walker?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Watch a small robot learn to walk, live in your browser | 85 |
-| 9 | [Andika](https://www.producthunt.com/products/andika?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | AI Coding Agent | 10 |
-| 10 | [Halvr](https://www.producthunt.com/products/halvr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | AI Cost Tracking by Customer and Feature | 8 |
+| 1 | [AI Engineering from Scratch](https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | From neural nets to production AI in 542 free lessons | 245 |
+| 2 | [Conjuro](https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Client calls to tasks to invoices, nothing goes unbilled | 216 |
+| 3 | [World Model for Agentic Commerce](https://www.producthunt.com/products/gordon-world-model?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Stress-test your store checkout with AI agents before launch | 196 |
+| 4 | [AIWriteBook](https://www.producthunt.com/products/aiwritebook?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Write, edit, format and distribute books in your voice | 187 |
+| 5 | [Claude Cross-Project Messaging](https://www.producthunt.com/products/claude?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Let your Claude projects talk to each other | 172 |
+| 6 | [Willow Notetaker for iOS](https://www.producthunt.com/products/willow-voice?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Meeting notes you can take with you | 114 |
+| 7 | [Lanes by Polylane](https://www.producthunt.com/products/polylane?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Autonomous agents that continually improve your software | 108 |
+| 8 | [NotClass](https://www.producthunt.com/products/notclass?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | A whiteboard with an AI teacher that won’t think for you | 106 |
+| 9 | [AimYear](https://www.producthunt.com/products/aimyear?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | The tracker that tells you when your work didn't count | 18 |
+| 10 | [AI Visibility by Screpy](https://www.producthunt.com/products/screpy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+star-observatory+%28ID%3A+294245%29) | Track your brand in ChatGPT, Gemini & other AI answers | 16 |
 
 ### 🦙 Ollama 熱門模型 Top 10
 
 | # | 模型 | Pulls(累計) | 今日新增 | 功能 |
 |:-:|------|----------:|--------:|------|
-| 1 | [llama3.1](https://ollama.com/library/llama3.1) | 122,200,000 | +100,000 | Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B |
-| 2 | [nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 102,000,000 | +100,000 | A high-performing open embedding model with a large token context window |
+| 1 | [llama3.1](https://ollama.com/library/llama3.1) | 122,200,000 | +0 | Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B |
+| 2 | [nomic-embed-text](https://ollama.com/library/nomic-embed-text) | 102,100,000 | +100,000 | A high-performing open embedding model with a large token context window |
 | 3 | [deepseek-r1](https://ollama.com/library/deepseek-r1) | 96,300,000 | +0 | DeepSeek-R1 is a family of open reasoning models with performance approa |
-| 4 | [llama3.2](https://ollama.com/library/llama3.2) | 90,500,000 | +0 | Meta's Llama 3.2 goes small with 1B and 3B models. |
-| 5 | [qwen2.5](https://ollama.com/library/qwen2.5) | 53,800,000 | +300,000 | Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, e |
-| 6 | [qwen3](https://ollama.com/library/qwen3) | 49,600,000 | +200,000 | Qwen3 is the latest generation of large language models in Qwen series,  |
-| 7 | [gemma3](https://ollama.com/library/gemma3) | 43,000,000 | +0 | The current, most capable model that runs on a single GPU. |
+| 4 | [llama3.2](https://ollama.com/library/llama3.2) | 90,600,000 | +100,000 | Meta's Llama 3.2 goes small with 1B and 3B models. |
+| 5 | [qwen2.5](https://ollama.com/library/qwen2.5) | 54,000,000 | +200,000 | Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, e |
+| 6 | [qwen3](https://ollama.com/library/qwen3) | 49,700,000 | +100,000 | Qwen3 is the latest generation of large language models in Qwen series,  |
+| 7 | [gemma3](https://ollama.com/library/gemma3) | 43,100,000 | +100,000 | The current, most capable model that runs on a single GPU. |
 | 8 | [gemma2](https://ollama.com/library/gemma2) | 38,400,000 | +0 | Google Gemma 2 is a high-performing and efficient model available in thr |
 | 9 | [mistral](https://ollama.com/library/mistral) | 34,600,000 | +0 | The 7B model released by Mistral AI, updated to version 0.3. |
-| 10 | [gemma4](https://ollama.com/library/gemma4) | 32,500,000 | +100,000 | Gemma 4 models are designed to deliver frontier-level performance at eac |
+| 10 | [gemma4](https://ollama.com/library/gemma4) | 32,600,000 | +100,000 | Gemma 4 models are designed to deliver frontier-level performance at eac |
 
 > ⚠️ 本次部分來源抓取失敗:
 >
