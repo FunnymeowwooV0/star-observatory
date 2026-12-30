@@ -1772,3 +1772,13 @@ date,rank,repo,new_stars,total_stars,language,url,description
 2026-12-29,8,thisnick/agent-wechat,841,4382,Rust,https://github.com/thisnick/agent-wechat,"Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
 2026-12-29,9,NVIDIA/warp,680,8851,Python,https://github.com/NVIDIA/warp,"A Python framework for GPU-accelerated simulation, robotics, and machine learning."
 2026-12-29,10,google/or-tools,605,16738,C++,https://github.com/google/or-tools,Google's Operations Research tools:
+2026-12-30,1,BitterSecurity/Decepticon,2508,30912,Python,https://github.com/BitterSecurity/Decepticon,Autonomous Hacking Agent for Red Team
+2026-12-30,2,0x0funky/agent-sprite-forge,2086,13789,Python,https://github.com/0x0funky/agent-sprite-forge,"Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+2026-12-30,3,thisnick/agent-wechat,1877,5514,Rust,https://github.com/thisnick/agent-wechat,"Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
+2026-12-30,4,Panniantong/Agent-Reach,1676,130734,Python,https://github.com/Panniantong/Agent-Reach,"Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees."
+2026-12-30,5,Thysrael/Horizon,1197,24169,Python,https://github.com/Thysrael/Horizon,"📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+2026-12-30,6,mattpocock/skills,1134,361340,Shell,https://github.com/mattpocock/skills,Skills for Real Engineers. Straight from my .agents directory.
+2026-12-30,7,HeyPuter/everything,692,18149,JavaScript,https://github.com/HeyPuter/everything,We're rebuilding and open-sourcing the world’s software from scratch.
+2026-12-30,8,pbakaus/impeccable,561,133302,Rust,https://github.com/pbakaus/impeccable,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+2026-12-30,9,NousResearch/hermes-agent,390,277738,Python,https://github.com/NousResearch/hermes-agent,The agent that grows with you
+2026-12-30,10,shinyobjectz/raea,295,8350,TypeScript,https://github.com/shinyobjectz/raea,"Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
