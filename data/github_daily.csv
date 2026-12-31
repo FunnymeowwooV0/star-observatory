@@ -1782,3 +1782,13 @@ date,rank,repo,new_stars,total_stars,language,url,description
 2026-12-30,8,pbakaus/impeccable,561,133302,Rust,https://github.com/pbakaus/impeccable,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
 2026-12-30,9,NousResearch/hermes-agent,390,277738,Python,https://github.com/NousResearch/hermes-agent,The agent that grows with you
 2026-12-30,10,shinyobjectz/raea,295,8350,TypeScript,https://github.com/shinyobjectz/raea,"Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows."
+2026-12-31,1,cursor/plugins,2574,33332,TypeScript,https://github.com/cursor/plugins,Cursor plugin specification and official plugins
+2026-12-31,2,0x0funky/agent-sprite-forge,2326,15202,Python,https://github.com/0x0funky/agent-sprite-forge,"Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
+2026-12-31,3,BitterSecurity/Decepticon,2052,32493,Python,https://github.com/BitterSecurity/Decepticon,Autonomous Hacking Agent for Red Team
+2026-12-31,4,mattpocock/skills,1689,362810,Shell,https://github.com/mattpocock/skills,Skills for Real Engineers. Straight from my .agents directory.
+2026-12-31,5,physicsdolphin/nv-uefi-unlocker,1170,6480,Rust,https://github.com/physicsdolphin/nv-uefi-unlocker,UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
+2026-12-31,6,togg53192-cmd/jailbreaks,1164,33363,,https://github.com/togg53192-cmd/jailbreaks,LIST OF ALL MY JAILBREAKS
+2026-12-31,7,pbakaus/impeccable,1065,134302,Rust,https://github.com/pbakaus/impeccable,"The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
+2026-12-31,8,thisnick/agent-wechat,1024,5816,HTML,https://github.com/thisnick/agent-wechat,Paused. Updates: thisnick.me/updates
+2026-12-31,9,NousResearch/hermes-agent,776,278399,Python,https://github.com/NousResearch/hermes-agent,The agent that grows with you
+2026-12-31,10,infiniflow/ragflow,635,97371,Go,https://github.com/infiniflow/ragflow,RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
